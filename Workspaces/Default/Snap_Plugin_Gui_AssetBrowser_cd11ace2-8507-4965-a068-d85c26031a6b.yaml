@@ -1,0 +1,65 @@
+CollapsedEntities:
+  type: stringset
+  value:
+    size: 59
+    values:
+      - Badge Animation.ts
+      - Badge.png
+      - Eye Color.mat
+      - Hint - Pinch Zoom.lspkg
+      - Hint - Pinch Zoom.lspkg/package.native
+      - "Image Marker [EDIT_ME] 2.imgmarker"
+      - ImageMaterial.mat
+      - Kitty.lspkg/Resources/3D Objects
+      - MarkerBridge.js
+      - SpectaclesInteractionKit.lspkg
+      - SpectaclesInteractionKit.lspkg/package.native
+      - Text To Speech Module.textToSpeechModule
+      - VoicePinch 1.js
+      - VoicePinch.js
+      - cute-home-robot/source/roboKawaii_last.fbx/.hidden
+      - cute-home-robot/source/roboKawaii_last.fbx/.hidden/M_Metal1
+      - cute-home-robot/source/roboKawaii_last.fbx/.hidden/white
+      - cute-home-robot/source/roboKawaii_last.fbx/Animations/BaseLayer
+      - cute-home-robot/source/roboKawaii_last.fbx/Materials
+      - cute-home-robot/source/roboKawaii_last.fbx/Materials/M_Metal1
+      - cute-home-robot/source/roboKawaii_last.fbx/Materials/M_Pantalla1
+      - cute-home-robot/source/roboKawaii_last.fbx/Materials/M_Pantalla2
+      - cute-home-robot/source/roboKawaii_last.fbx/Materials/M_Rueda
+      - cute-home-robot/source/roboKawaii_last.fbx/Materials/M_Suelo
+      - cute-home-robot/source/roboKawaii_last.fbx/Meshes
+      - cute-home-robot/source/roboKawaii_last.fbx/Meshes/Cylinder001
+      - cute-home-robot/source/roboKawaii_last.fbx/Meshes/Robo
+      - cute-home-robot/source/roboKawaii_last.fbx/Meshes/Robo1
+      - cute-home-robot/source/roboKawaii_last.fbx/Meshes/Robo2
+      - cute-home-robot/source/roboKawaii_last.fbx/Meshes/Robo3
+      - cute-home-robot/source/roboKawaii_last.fbx/roboKawaii_last
+      - cute-home-robot/textures
+      - cute-home-robot/textures/M_Metal1_AO.jpg
+      - cute-home-robot/textures/M_Metal1_albedo.jpg
+      - cute-home-robot/textures/M_Metal1_metallic.jpg
+      - cute-home-robot/textures/M_Metal1_normal.png
+      - cute-home-robot/textures/M_Metal1_roughness.jpg
+      - cute-home-robot/textures/M_Pantalla1_AO.jpg
+      - cute-home-robot/textures/M_Pantalla1_albedo.jpg
+      - cute-home-robot/textures/M_Pantalla1_metallic.jpg
+      - cute-home-robot/textures/M_Pantalla1_normal.png
+      - cute-home-robot/textures/M_Pantalla2_AO.jpg
+      - cute-home-robot/textures/M_Pantalla2_albedo.jpg
+      - cute-home-robot/textures/M_Pantalla2_metallic.jpg
+      - cute-home-robot/textures/M_Pantalla2_normal.png
+      - cute-home-robot/textures/M_Pantalla2_roughness.jpg
+      - cute-home-robot/textures/T_Rueda_ao.jpg
+      - cute-home-robot/textures/T_Rueda_d.jpg
+      - cute-home-robot/textures/T_Rueda_n.jpg
+      - cute-home-robot/textures/T_Rueda_r.jpg
+      - cute-home-robot/textures/T_Suelo2_ao.jpg
+      - cute-home-robot/textures/T_Suelo2_d.jpg
+      - cute-home-robot/textures/T_Suelo2_mask.jpg
+      - cute-home-robot/textures/T_Suelo2_n.jpg
+      - cute-home-robot/textures/T_Suelo2_r.jpg
+      - flat.ss_graph
+      - image_unlit.ss_graph
+      - qrcode_323604021_d4fd9873963975697e927cca5c2e4a711774119372 2.png
+      - qrcode_323604021_d4fd9873963975697e927cca5c2e4a711774119372.png
+  options: 4

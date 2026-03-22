@@ -1,0 +1,25 @@
+- !<AnimationLayer/32832bbb-06bd-45d7-b707-bb4be95011ff>
+  PackagePath: ""
+  BlendMode: Default
+  ScaleMode: Multiply
+  Positions:
+    - time: 0.000000
+      value: {x: 17.828630, y: 0.000000, z: 0.000000}
+    - time: 0.966667
+      value: {x: 17.828630, y: 0.000000, z: 0.000000}
+  Rotations:
+    - time: 0.000000
+      value: {0: -0.000000, 1: -0.099915, 2: 0.000000, 3: 0.994996}
+    - time: 1.000000
+      value: {0: -0.000000, 1: -0.099915, 2: 0.000000, 3: 0.994996}
+  Scales:
+    - time: 0.000000
+      value: {x: 1.000000, y: 1.000000, z: 1.000000}
+    - time: 0.966667
+      value: {x: 1.000000, y: 1.000000, z: 1.000000}
+  VertexCacheAnimations:
+    []
+  Visibilities:
+    []
+  BlendShapeAnimations:
+    {}

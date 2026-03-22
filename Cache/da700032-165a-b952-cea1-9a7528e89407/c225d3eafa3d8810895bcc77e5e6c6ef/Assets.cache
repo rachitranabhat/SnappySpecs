@@ -1,0 +1,10 @@
+- !<AssetCache>
+  AssetFiles:
+    edad7d53-55da-40b1-9025-fad0e7207862: da700032-165a-b952-cea1-9a7528e89407/c225d3eafa3d8810895bcc77e5e6c6ef/Data/TriggerStartAudioTrack.wav
+  Assets:
+    - !<FileAudioTrack/edad7d53-55da-40b1-9025-fad0e7207862>
+      PackagePath: ""
+  SourceHash: c225d3eafa3d8810895bcc77e5e6c6ef
+  FileHash: 77644694204b04ceedc6bd8247c2b0ab
+  NativePackageItems:
+    []

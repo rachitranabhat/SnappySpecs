@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    548c3f1d-f429-4dc1-bdda-0b76b4b02175: d6eed854-7034-11ff-db9a-2e8dd1669b05/e4a5e084531eeb3237939a73ce2b3a18/Data/SimpleRefl_02.jpg
+  Assets:
+    - !<FileTexture/548c3f1d-f429-4dc1-bdda-0b76b4b02175>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 256
+        Height: 256
+  SourceHash: e4a5e084531eeb3237939a73ce2b3a18
+  FileHash: 92eac359fa4af464ecaf7a182bb5ca0e
+  NativePackageItems:
+    []

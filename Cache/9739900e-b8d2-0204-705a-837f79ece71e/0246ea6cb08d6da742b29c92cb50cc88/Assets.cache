@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    1f097037-8815-4ec7-b90e-a9321934185b: 9739900e-b8d2-0204-705a-837f79ece71e/0246ea6cb08d6da742b29c92cb50cc88/Data/MaskMap.png
+  Assets:
+    - !<FileTexture/1f097037-8815-4ec7-b90e-a9321934185b>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 512
+        Height: 512
+  SourceHash: 0246ea6cb08d6da742b29c92cb50cc88
+  FileHash: 00a91febbef5ebf9b0d76d8b51336d8b
+  NativePackageItems:
+    []

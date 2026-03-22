@@ -1,0 +1,146 @@
+- !<AssetImportMetadata/24b427fb-4743-6c81-11b8-91697c2a9aa1>
+  ImportedAssetIds:
+    .hidden/blinn1: !<reference> cf3ed791-9a05-42e9-b7e4-a83733cbbf1a
+    .hidden/white: !<reference> 946b8aeb-44d7-40ba-bf2b-285357a5f570
+    04edf23fdbda5dba: !<reference> a5c67c45-5d99-45f0-8b21-70bab8082f8d
+    07cbb2a8d19fd00f: !<reference> 6d5fad11-db6d-4634-a094-782f0477d49f
+    0b7f368d99d42794: !<reference> d521c8b2-aef3-4989-8e4e-9b0d28d99a52
+    0e4f5147489e0272: !<reference> ac9dcff5-b3ec-445e-a354-cab40211e87d
+    0f7ba4d467b4bbcc: !<reference> 8ae5fb86-c9bf-445f-94d4-de0dce085605
+    10e04e83a8e2ec71: !<reference> fd024aef-4440-4af3-9106-9e39ac64028e
+    1105963deed30b28: !<reference> c5017014-80ad-4443-94d4-c9ef8316cafe
+    14cee6d51b6072b2: !<reference> 56aaa7fa-a122-4b87-bc39-4384a0788a2d
+    1515d476ba59be8f: !<reference> cff3b3dd-f43c-4a3a-a576-a102be7c5f12
+    17b4f749000f4222: !<reference> c64703f6-de3e-4f52-929a-8fdefae361b7
+    2117c1a86e5046fe: !<reference> 640de103-14b8-4aac-a724-f7487e039336
+    3196e897aeff559d: !<reference> dd43e1d6-a076-4488-a27e-e9be99a26114
+    321c8637d864247a: !<reference> 6049ced7-274e-4b18-ac87-390d119438e2
+    345a149216d8896d: !<reference> 5f655256-e57b-4284-96c4-4bf8716cd954
+    3689d51714aaffa2: !<reference> 52ad099d-e4b7-4107-9195-69ac78377c82
+    39940387022a17b8: !<reference> 99b97b8d-340f-494d-a9f8-28b171ab3245
+    407f4d178b0b4cd8: !<reference> abf8831a-463f-41fc-994c-948f3bb2538f
+    40f9cf7a076f7ab6: !<reference> 3af9fd20-6dcf-47ba-a9f5-b1b8c5feb620
+    4806155f64b9cff9: !<reference> b836daf4-27f4-4c74-9ef1-6e204ee86e02
+    4cc6303c2e642cd7: !<reference> 2d575b40-ad99-429d-a407-bc88dda543b0
+    4d79b87ade7d3849: !<reference> c0c1d364-bdd0-4a04-9c8c-4b0cf6fb4fa2
+    5c42180b67733fef: !<reference> ff1fc852-2fa9-4415-9bce-8c0c07e016ca
+    604379ce1a28157b: !<reference> fa58e993-be64-48e2-8454-e79695673706
+    651e4d64a51d444e: !<reference> 799f50ec-d824-4cd1-958f-1b6aed9a69ce
+    6b006df6ba0b3ffa: !<reference> a9164f81-4182-433a-8a03-f6f47fb040bf
+    704df49f90fa86c5: !<reference> 13e24cd8-b8c9-46c3-a61b-053adb049df0
+    73594ce135abc08f: !<reference> 7817d304-4500-428d-9395-5a06bab2ef21
+    746da1019bc16975: !<reference> 656a0c3b-5381-411d-8c08-69f6144a9c8c
+    77cd8e9f5f2bec63: !<reference> b868aca9-a7a0-4b63-b1ed-0b1a0257ca9d
+    78c0a6122b19812f: !<reference> ce2985e5-4cfb-4f07-ba67-dd5d4e009f46
+    7a0dd5cd69df73fa: !<reference> e653c29f-b017-4447-b9be-ff169cff8815
+    7bdda806fa1aae56: !<reference> e6166ab6-6743-44f6-95a3-aaa287f614d6
+    7cb5a22e1c1996eb: !<reference> b639e54b-3034-4ce6-b9ed-dd3c785d6b7c
+    82009a8e538d50f7: !<reference> 80ccd787-f911-4f95-abdc-aa6765c83402
+    8592390fb0254145: !<reference> 011394c5-91fa-4377-9a57-ada4bff5a86a
+    882ab22b8a065f2e: !<reference> 20ace81f-56ea-4fe2-ba9e-79c2f440c98f
+    8ae65e47b1767dc5: !<reference> db772de6-bb89-490b-bbb5-e4a821aa963e
+    8cc570917a574116: !<reference> ce0fb86d-9e0e-4d9f-81f8-a06b83166b1e
+    8fc10e564b9ad876: !<reference> 34602cce-9536-4132-ac5a-49804b8c11af
+    9312963337804209: !<reference> 334697e4-9412-4678-883b-65d62d8fe5d5
+    95212f21e194c489: !<reference> a28d7c48-288d-4bd9-a08c-7f702f583c81
+    955125535345c6ba: !<reference> d03449ff-9dae-4d7e-9160-e4e1c1d8ba29
+    9bebda6b058f9c51: !<reference> 0d29ac2f-b015-40e2-9ad6-94171de6a69d
+    BaseLayer: !<reference> d2c49cf4-4b69-463d-aba6-68a9aac8e599
+    Materials/blinn1: !<reference> 62b25a81-94f6-40c1-84bc-ef25ad394c22
+    Materials/blinn1|blinn1|GraphPassInfo: !<reference> 851235eb-d3f0-4582-a98c-fbec0824874d
+    Meshes/collar_lo: !<reference> 1cab8a43-b2d2-4a87-9c87-436181686cba
+    Meshes/polySurface1: !<reference> 41eeb064-12a5-4513-8174-5af8e9695bc5
+    Meshes/polySurface2: !<reference> 459b4a57-3a2c-4167-8469-f7bcb48c9aa1
+    Meshes/polySurface3: !<reference> dbb7fe37-2b27-4f17-9503-8193f66d0faf
+    Meshes/polySurface4: !<reference> 2d2d485d-b70a-440b-8729-523ad9c815df
+    Meshes/polySurface5: !<reference> a94798fe-f715-4cde-be4a-62d1649e981c
+    Meshes/polySurface6: !<reference> b34b3023-2ccb-4e9a-a785-b557ac08a63b
+    Meshes/polySurface7: !<reference> 6fbf2ede-8b13-45e5-b009-52cf418a13cd
+    Meshes/tag_lo: !<reference> fc0a67ec-86b3-4e50-bc5f-6e6dca761eac
+    Scene: !<reference> 6403c449-e75f-48a3-b32f-b61dd8b5869f
+    a3997cf427bd2b2d: !<reference> f19662f0-5148-4fa7-9e4d-04eb18b452f6
+    a732fb0f9d1abe9a: !<reference> 641c4d41-5081-42d2-823c-7dae7e851a4e
+    a798202388abb2e9: !<reference> 10bdbe0e-814e-4e0d-a3bf-69db5badf9c4
+    a7bbd895bd508b4f: !<reference> d1dfac04-f659-4e2d-aee5-795901510f6c
+    af2f8cf9c8a080b1: !<reference> dc2eb923-6471-4199-b50c-b4991fee6972
+    b088dc4eee83f6af: !<reference> 7d7cf1d9-c2f3-4f24-b211-0c993fedfacb
+    b12b3326b7e1f9b1: !<reference> a97fad5e-05f0-4d52-9c4e-aaed5c39fe89
+    b1ba38a11f2c716a: !<reference> 283c281a-222d-418a-8ea2-ba192e332db2
+    b41d5ba62924f334: !<reference> 66488dd5-3d4e-4a6a-8c46-0713c221835a
+    b4e942cdae918a47: !<reference> 70fba4c1-d136-4a59-9953-edb454254bbf
+    b6419e846c832e9c: !<reference> d1dabc69-7f00-4b85-99af-d0dbe9b41fc5
+    b7da0918922b81f5: !<reference> d8ee907b-8f1f-4be9-9142-a1cff2987a12
+    b7f499f71ff48f32: !<reference> 790cbc8d-68bd-4e08-9ca7-3c712007a7e1
+    ba33bc407e6c72ef: !<reference> 4d0145c1-1d19-400c-bb34-1790085f3a0e
+    bc23748c15ae1c8e: !<reference> dd251498-2db1-4615-b63a-b8fc800b4458
+    bd2d026b724aacd7: !<reference> 44a2aadb-8da4-4101-b8cf-4655e8a2ec2a
+    beacc47a82e13bea: !<reference> 2eeeb7ec-a2e6-4740-9ac3-bbddf455bc97
+    c2eb923b93c6ca74: !<reference> f9346b1f-5c1b-4af4-814d-6b40df030044
+    c4dc6131c0d4ecc1: !<reference> 27b39b30-300b-4919-b67f-f9d6ee7b5736
+    c50fb617e0362d56: !<reference> 5c34fe68-1c36-4aa1-8e88-17e83026c165
+    ce1c534d55bc8cd9: !<reference> cbe740b1-e7cc-496e-9b10-43ad04a444bc
+    ced1e7267b7dcde5: !<reference> ed3e7d5f-3b24-4b5d-865b-f38ff779fd69
+    d3b4b484187ed084: !<reference> f1db936a-9f78-4e99-8b1e-76d390e47184
+    d574d3f86b0908fc: !<reference> f375e70f-36c3-4ad2-bfd4-57cf35b3f633
+    d75838d7bfd52be6: !<reference> e7106c2b-af5c-4123-88bf-b7e17af869d3
+    d9d9295483e8bfff: !<reference> 37627a53-febc-4b37-887a-688ae7b22eef
+    d9f261a82136b605: !<reference> f64262d8-f5f3-4161-aa86-fb007078f7bb
+    da8a31e4c8e53859: !<reference> 46a9908c-0e35-456d-b157-3df224c5805d
+    db4190abf2963258: !<reference> 84ea6f5b-f9ab-444e-974d-c2e71c7abd70
+    dc5a1c5ffdc51688: !<reference> 6744fa47-d913-41c4-a9da-3b35194d3669
+    dd697acfa1fc986c: !<reference> 79b229a6-145c-43fe-a1e6-468a887d4397
+    de7604e7cf42d54b: !<reference> 00344676-eeec-4b59-9cc1-c85a787f5555
+    e1ddde9b3070fbc6: !<reference> 2ccefeba-7575-4d81-afa2-4bfbc8042324
+    ea61051dde995a1b: !<reference> 591a2b37-4481-49bd-b135-8adc729f8ae2
+    f05bd33505ddd9d6: !<reference> 27888643-252d-4fbd-82cc-d517bc3875bb
+    f139ada04995f8d3: !<reference> 33c98b9f-1bec-49c5-99a2-213374c653cd
+    f15d05692dd550b6: !<reference> 008afe9b-0d25-48ea-9c38-930e6c87ed02
+    f46941ea15226d69: !<reference> ba31e122-ce54-42ff-908d-1ad9324688cc
+    f812a35c0adbedee: !<reference> 862ae751-f855-4ea4-967f-94e79f135cf2
+    fae3940b100ab7f2: !<reference> 49c93f40-3c58-4ab7-9973-009fe5dd6cc4
+    fb308d79cb13acac: !<reference> 817f011a-bd27-4952-aa7a-1efd529a5b24
+  ImporterName: FbxImporter
+  PrimaryAsset: !<reference> 6403c449-e75f-48a3-b32f-b61dd8b5869f
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 4ede72c9-12bd-4c05-816e-62432308b92c
+  DependentFiles:
+    []
+  ImporterSettings: !<FbxImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategory
+    PersistentIdGenerationAlgorithm: DescriptorBased
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangentsAndBinormals: true
+    RegenerateTangentsAndBinormals: false
+    RegenerateNormalsForSkinnedMeshes: true
+    ImportBlendShapeAnimation: true
+    ImportVertexAnimation: true
+    GeneratePivots: true
+    TriangulateNURBS: true
+    UseLegacyFbxLoader: false
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<SingleCompressionSettings>
+        CompressorName: None
+        CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+      Performance Compression: !<SingleCompressionSettings>
+        CompressorName: Performance
+        CompressionSettings: !<TextureCompressionSettings>
+          Level: Medium
+    ExtensionMappings:
+      mesh: None Compression
+      jpg: Performance Compression
+    Overrides:
+      {}
+- !<ObjectPrefabAssetData/4ede72c9-12bd-4c05-816e-62432308b92c>
+  Prototype: !<ObjectOwner/3dd5d33e-ac0f-4e0e-b616-f7c330655048>
+    PackagePath: ""
+    objects:
+      []

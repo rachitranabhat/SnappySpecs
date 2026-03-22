@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    993471e2-b4ba-43ab-aa8c-eebe65854b31: 228fd7a4-8f1d-493d-9f06-868de473f62e/35a9c8b2611fa620909903800a31e7a4/Data/M_Metal1_roughness.jpg
+  Assets:
+    - !<FileTexture/993471e2-b4ba-43ab-aa8c-eebe65854b31>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 2048
+        Height: 2048
+  SourceHash: 35a9c8b2611fa620909903800a31e7a4
+  FileHash: 1e5596a03bac7460fce7d082e732de70
+  NativePackageItems:
+    []

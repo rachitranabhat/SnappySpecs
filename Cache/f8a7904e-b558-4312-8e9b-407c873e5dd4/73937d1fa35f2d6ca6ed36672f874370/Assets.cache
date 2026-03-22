@@ -1,0 +1,4269 @@
+- !<AssetCache>
+  AssetFiles:
+    {}
+  Assets:
+    []
+  SourceHash: 73937d1fa35f2d6ca6ed36672f874370
+  FileHash: 3618a0b6d857a6820f5ae536a0e964af
+  NativePackageItems:
+    - !<own> f9794b82-0a40-a988-e29f-93b18202ab0d
+    - !<own> b87f1ec6-c844-1422-5aaa-3fb4269f77a0
+    - !<own> cd7f755f-006d-8859-0ed2-b35cce808905
+    - !<own> be5e4ea0-5f99-70b7-bb02-5f0c5517154c
+    - !<own> 12970dc3-10a7-f92d-42d1-ee1951977b9c
+    - !<own> 75029f1d-3952-af85-3767-c4a158c81a26
+    - !<own> 82a738cc-d1af-620c-ce23-7de737842607
+    - !<own> a3a765ab-8bf6-6ce2-e4e4-af7a462a6c88
+    - !<own> c9434a85-8a47-59c4-7f47-594b44778e87
+    - !<own> 1b18fb14-9525-bcd7-dce6-c8f101f70c94
+    - !<own> be4910b2-18f9-08fb-4825-6cf815546169
+    - !<own> 3f972b3d-ebfd-30b3-a6e0-afd475cf4b3d
+    - !<own> 59161850-282b-2926-d9df-117f8071291e
+    - !<own> 3ff07ab0-3452-d63b-f6de-ba0ee1b3bc72
+    - !<own> 020ed986-64bc-209c-4318-fa71be3ad48b
+    - !<own> 91b25726-e87d-1a6a-e231-194fdf4a6be8
+    - !<own> 6f329e60-78ef-414e-861f-3763cd236530
+    - !<own> 3e8b5e23-a947-2cbd-27ba-9483fb110a69
+    - !<own> d8cb4478-95a8-0717-01af-9b023c6750fe
+    - !<own> cb6d6d5e-6341-fb22-a064-a667300f7e63
+    - !<own> 42df85c1-3a09-78ed-9a43-f0c704196f01
+    - !<own> 7cb4afa7-9f76-f53c-a609-c768cb71aca9
+    - !<own> b66dd663-912b-0704-c2f5-5f55e15b9535
+    - !<own> 91c8bdd6-7150-9145-106b-fbf1391d2483
+    - !<own> 33a36102-c208-4535-9ccb-ae9a91b607a4
+    - !<own> c0f6369c-ce3e-6293-3909-ad043a47be65
+    - !<own> 9a30827d-88f8-3463-5d3e-b6fb47b85feb
+    - !<own> d35dfb7c-f01d-0f7c-a298-3bd31d67797a
+    - !<own> f8f23528-cb30-f8a0-967d-fbf5c73a99e9
+    - !<own> 26d387f3-fb8f-dadd-a7e1-9cb19da8268c
+    - !<own> d1f5fc1d-0d64-0dd1-9d48-dbf35d5f04d5
+    - !<own> 88019730-3134-adff-4ef9-46a2e6eefa02
+    - !<own> 86e7fa50-5b86-1631-ebcf-6eeb5ac43cdc
+    - !<own> 373de2b9-3bdc-d732-46b3-ddf4aafadbde
+    - !<own> b0cc5e68-82dc-1682-3144-e067ebaf4b8d
+    - !<own> 12fbcd15-a09b-e2c1-89a4-26250d932e63
+    - !<own> c12daef5-557c-bd02-fac6-5bc99fa170f1
+    - !<own> c6cb0bf8-f38c-9d63-4092-d41131b87064
+    - !<own> 6b401a82-45b2-fcc2-937a-2fd7206183bb
+    - !<own> 7bd18bdd-29da-6241-0c3e-dfae0c9dd1e9
+    - !<own> 465804ab-1493-f1e9-4cb2-760e44975fb4
+    - !<own> de7bf950-c478-e4b5-36b5-adb268594921
+    - !<own> bfede2ff-d5b0-b849-90de-9939167d6362
+    - !<own> 4e208692-834e-242f-929e-b852c8c0bba1
+    - !<own> bbda30fc-a55b-4d7e-756c-6bdd7d4f54a5
+    - !<own> 434e7114-3056-8ff2-02c7-8b59e337185b
+    - !<own> 36aac748-da8d-c5a7-93b6-7522eabba585
+    - !<own> 68618e5d-fcf9-e880-ce0c-35c42553c92e
+    - !<own> 9471dfd8-3bb5-bece-1efe-0d2485344272
+    - !<own> 44a9b41a-9d8b-397a-e78d-587b53976456
+    - !<own> b61cb5b7-5682-e6d9-0e26-d1504ee4e812
+    - !<own> 437eb161-c864-4642-3fac-7bea3f845ba2
+    - !<own> 62f6a6db-9815-691d-725f-4fdc57990648
+    - !<own> 68275f7f-ddaf-7d01-18c8-11d5e3b1ba41
+    - !<own> a59b98cb-2ccc-130f-b170-8272fd8a2977
+    - !<own> c92a1459-1d6f-0af0-98c4-cfaea6ef8e32
+    - !<own> 1fbf1187-7afe-819e-e297-71e3e07b91d9
+    - !<own> 1471d238-605e-3301-b3d9-7ca7467d2709
+    - !<own> 8a964547-9663-cb39-2750-5bf716977620
+    - !<own> 97586879-91a3-9830-1245-2aaeb9490938
+    - !<own> 4277cb64-6fd9-8d27-2458-d6e83932ba21
+    - !<own> a9445911-037c-4db2-a41d-7bf769b333d5
+    - !<own> a6aba9ba-f149-30ba-1d1a-2eef0d6c29d7
+    - !<own> 26bb2431-42ff-339f-bf45-5eb997c6116d
+    - !<own> 61a8a61a-b7d6-d5f3-2d1b-0d1da74cbf2e
+    - !<own> 748ce8df-d1a0-6bba-b90c-a8e547c28d91
+    - !<own> d3ffade4-8d88-8cd5-73a8-f8a1bb01b2df
+    - !<own> cbb625bf-f6b3-2032-f4c5-2eb143bf0423
+    - !<own> 3fc9dc6f-436d-8405-376d-d1b0e0db97a6
+    - !<own> 7761c72b-948a-90f8-8c7e-f42e8d6385c8
+    - !<own> 7b5532b9-e052-795a-2d71-b78840fce361
+    - !<own> 12769789-18fe-0fe9-2755-5f01b92d14ae
+    - !<own> ea05e5ff-333e-bd93-c347-7e4efc778d05
+    - !<own> 92d37692-f966-8304-4d8a-2c407a8ac494
+    - !<own> f874f376-b5fa-1cec-f9d6-a3dea1f74412
+    - !<own> e935a44b-c4ee-69ed-6473-c3dde714af3d
+    - !<own> 8e8cebf3-1370-6201-9e67-f0127beddf0f
+    - !<own> 8c66402d-ee42-d1d7-9bb2-8da57df886bc
+    - !<own> 50f445bb-526c-33b7-bfc8-dcd8a678d0e6
+    - !<own> ed9565c3-05e0-4448-bc59-6cc6802803f4
+    - !<own> 87f5f2c2-224b-a727-ab29-ea1f9d60116d
+    - !<own> d1a699de-cd70-be50-0f14-b77ef272d5a1
+    - !<own> 8361aacf-c48b-c0c5-6765-ee467ae1b387
+    - !<own> 7e084bc4-04b3-57ff-5256-26f2ae420cb6
+    - !<own> 85acce4c-160e-7f00-3ea4-d596e40c31df
+    - !<own> 67749fff-87e8-804c-5cea-f344b8ccd663
+    - !<own> 506e4c94-b8ec-67d0-c668-dfa1a49e3890
+    - !<own> e25e6a01-3644-135c-3688-ed980665ddc6
+    - !<own> 9ce2ff14-1712-fd7c-3cec-3c30db5d77e1
+    - !<own> 87bdf7e6-41c7-b574-7239-66cc3612e393
+    - !<own> 6a07532c-2fe6-526d-88b8-82baa163a55f
+    - !<own> 9c0859fc-6d5f-a999-2567-eee7e610fd66
+    - !<own> 5ef73a17-4dc1-cdd8-784a-b59ec3669c47
+    - !<own> 95b7fa1a-9bfb-1605-3b45-c4091d8a59cc
+    - !<own> 64ac9c09-e820-e829-e1c1-a9e5e653217c
+    - !<own> 65295691-6a2e-c333-4db6-1f6e9dad67ea
+    - !<own> 6c31c795-4356-fd0e-841f-6b81309bf36b
+    - !<own> 179e58b2-cd0c-87cf-6896-a16a216e2bdd
+    - !<own> 44e8b672-46b4-d898-525e-352ddc47de62
+    - !<own> d7866bfd-8132-b739-5b86-df5a903ea641
+    - !<own> aa129b02-e557-78f9-86da-64fb4cdd659f
+    - !<own> f586aa32-4000-42eb-2d53-e1bfd0523f6b
+    - !<own> 4bf10bf7-0e67-a2b6-b4e0-8367626529d1
+    - !<own> a6e5f720-4983-9477-9b49-51dc17e14ea7
+    - !<own> 40fce54e-6e08-0c5d-fd7f-98ca184ed201
+    - !<own> b4dad961-416e-4276-0a4c-ccd4e7424207
+    - !<own> 2c6cff7a-19b0-9346-4da9-cf91d08963cf
+    - !<own> 0b2cc77f-664b-beff-50ca-d243dbe362b5
+    - !<own> 8a8230b1-bdee-2b21-dc54-4c433dc5912f
+    - !<own> bdbf9ef1-70ff-f0d9-c81d-7ad62bc30e8c
+    - !<own> 476df270-7c87-6db5-ffe1-320b16d68087
+    - !<own> edb208ab-9b9d-f224-fd68-605ef346a723
+    - !<own> 2d9e8bbc-ced2-ff9c-89e4-dcc662f5b05a
+    - !<own> 90742ec3-cb77-debf-fbdf-49164db8220c
+    - !<own> b05bf50a-e65e-2103-bdad-6a3158a919a8
+    - !<own> 8e63bd43-fd81-3f61-7387-75219eaff321
+    - !<own> 65940e7b-6712-d098-86d2-9adbba9a6a3e
+    - !<own> 68e279a9-7449-d4e2-3b4e-2ce59a13978c
+    - !<own> 442edb0c-0e7d-6b76-ea16-bfaf768f9368
+    - !<own> 5faf8275-51d9-6c4e-2fbe-c6355fa5d290
+    - !<own> 6cc28fb6-024c-1989-8016-a1972bdd09af
+    - !<own> 3730ebbc-33d1-c67f-5e1b-cb3fed2064a4
+    - !<own> c8989851-56ae-9d08-9c02-6c499446643c
+    - !<own> 816bb780-f052-3495-1958-8e140f659353
+    - !<own> 139c1374-5fb4-f8b5-a821-c2583c0e691f
+    - !<own> 601fed98-6df1-2ec4-4fed-35ccb14960cd
+    - !<own> aac9d0fe-9124-90a7-aaa8-b2dd91e6baec
+    - !<own> fac7bc6c-27bb-4aec-7031-041e4eee6f4c
+    - !<own> c1210474-aa88-22ee-0673-0ee2d7567914
+    - !<own> 1080ad17-233b-bfaa-4aca-2f8fe54feeaa
+    - !<own> 87344c27-6d46-ea21-63cb-a833148c7e37
+    - !<own> 5a3e6ac2-a9fd-79d5-0f71-28fcf5402dd9
+    - !<own> 4944354e-93df-2514-990d-f65221630969
+    - !<own> 9219af43-bbe2-388b-ee72-a6549a19562d
+    - !<own> f7ea76d1-df8a-3220-201f-b6c896902827
+    - !<own> 39648766-36ba-a2c0-b487-0389b64097e1
+    - !<own> 21424af6-5389-3e5e-3df8-9eb2de966964
+    - !<own> e3cb98de-74e8-da59-8919-de844edd4d20
+    - !<own> 1c3482a3-9e49-e3df-4175-31915d3d9304
+    - !<own> b648e4a9-e5df-9742-1880-ca5e43d5ab18
+    - !<own> 13f6dbf3-8eab-68e0-bdbe-f911fcfb31cc
+    - !<own> b4c6641c-2635-1a38-e490-52a839eebcbc
+    - !<own> b68b9695-920b-e39f-331d-dc66a79668ca
+    - !<own> 59ae49d7-65d3-816b-66b3-5dc524a7aeff
+    - !<own> 5529ce38-e172-45f8-31fa-aa3c1e44f819
+    - !<own> bc96aff7-2cd6-8018-55d9-44e3d271ccc3
+    - !<own> b63236c3-323e-c346-94ab-a562403bcc88
+    - !<own> abe9cb72-d958-ab4d-8d63-97d84195827d
+- !<AssetImportMetadata/020ed986-64bc-209c-4318-fa71be3ad48b>
+  ImportedAssetIds:
+    AnimationMixerLayer: !<reference> e83aaffc-e2da-4990-af08-4b407ce1cc24
+  ImporterName: AnimationMixerLayerImporter
+  PrimaryAsset: !<reference> e83aaffc-e2da-4990-af08-4b407ce1cc24
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/034d006d-9d7f-4ba3-6197-550bc8033b5c>
+  PrefabRemaps:
+    []
+  Name: right_back_leg_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -37.875935, y: 1.917840, z: 42.907104}
+    Rotation: {x: 161.317474, y: -70.927200, z: 126.624290}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> 5d1c4905-fcd2-4d6a-68a1-5c7fb9513eae
+  Components:
+    - !<own> ef2b2e7a-91aa-436c-52cf-f8ffdea6c101
+- !<Animation/058d2b0c-3724-4b70-7854-68b436d00ace>
+  PrefabRemaps:
+    []
+  Name: component_602
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> aab53185-f87c-413c-9222-5009f7c73dfd
+    JUMP_1_60: !<reference> dab8766a-5ce1-440c-9fd6-3dcf312ba982
+- !<SceneObject/061a582d-8d03-4508-65d5-e4a183f3d60e>
+  PrefabRemaps:
+    []
+  Name: neck_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 15.197549, y: -0.000001, z: -25.391380}
+    Rotation: {x: -0.000000, y: 53.434631, z: -0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> d1c8da0e-ad82-4e1b-56e3-5bd28ce39da7
+  Components:
+    - !<own> 2bdbb308-5a73-413c-6300-10b9fbbcef1b
+- !<SceneObject/087a99c2-fc25-4645-6840-333f0f22961a>
+  PrefabRemaps:
+    []
+  Name: left_front_knee_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 22.664305, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.004213, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> fb6aa512-56da-40ae-5684-856ab2de18b7
+  Components:
+    - !<own> 6bc2a218-0f67-452c-70d4-5322f296a6b1
+- !<SceneObject/0925e3be-cd3f-485e-6a70-e2d215bb7980>
+  PrefabRemaps:
+    []
+  Name: right_front_toe_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 17.828630, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: -11.468534, z: -0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    []
+  Components:
+    - !<own> 29a7aa6b-de4a-487e-4ce1-c15f0909f793
+- !<SceneObject/0aa700bc-866d-4436-41ee-96b69415c6a7>
+  PrefabRemaps:
+    []
+  Name: tail_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: -44.976967, z: -1.864627}
+    Rotation: {x: -97.325005, y: -1.456899, z: -66.167931}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> b5c36260-acb2-4e93-5e4d-6e158cebbd62
+  Components:
+    - !<own> a75ec4e5-80a0-4198-6e75-61625f7cce0c
+- !<AssetImportMetadata/0b2cc77f-664b-beff-50ca-d243dbe362b5>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 753139dd-d6fd-4134-9119-b76f864c1f22
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 753139dd-d6fd-4134-9119-b76f864c1f22
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/0da6a7cc-74de-450e-77bc-8f6b94e6fab1>
+  PrefabRemaps:
+    []
+  Name: component_622
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> c406f115-25af-4098-8af7-320572142df0
+    JUMP_1_60: !<reference> 6dd672f2-eedd-4e72-9b75-6911cb46099e
+- !<AssetImportMetadata/1080ad17-233b-bfaa-4aca-2f8fe54feeaa>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 60523d02-c6a6-41a3-9fa2-7d0bcdcf7f40
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 60523d02-c6a6-41a3-9fa2-7d0bcdcf7f40
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/12713275-9b07-4b91-59fa-0f48cac667ce>
+  PrefabRemaps:
+    []
+  Name: component_639
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 2a545069-dc55-4644-a232-ca5caa809b94
+    JUMP_1_60: !<reference> d5ba4205-9cfc-416f-b108-e35f6a6a5e6c
+- !<AssetImportMetadata/12769789-18fe-0fe9-2755-5f01b92d14ae>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> a80ec962-3cdc-4891-9516-9f0f760038c6
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> a80ec962-3cdc-4891-9516-9f0f760038c6
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/12970dc3-10a7-f92d-42d1-ee1951977b9c>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 1e6e5740-b127-440a-8bbc-d2e2c4316b9b
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 1e6e5740-b127-440a-8bbc-d2e2c4316b9b
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/12aaa7cb-9f3a-4405-6ff8-003c6b1f8f6c>
+  PrefabRemaps:
+    []
+  Name: left_ear_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 104.895149, y: -97.134956, z: -26.297512}
+    Rotation: {x: 13.163963, y: 20.280283, z: -68.580193}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> b4391c4d-383f-4eca-4a9c-23d825c6648f
+  Components:
+    - !<own> edc31f96-0619-4c90-676e-bfd045c3379f
+- !<AssetImportMetadata/12fbcd15-a09b-e2c1-89a4-26250d932e63>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> f3b75be1-d8f1-4a48-b499-bed0ae48df6c
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> f3b75be1-d8f1-4a48-b499-bed0ae48df6c
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/139c1374-5fb4-f8b5-a821-c2583c0e691f>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 8cdc6446-2d26-49af-905c-f6adf4e88b66
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 8cdc6446-2d26-49af-905c-f6adf4e88b66
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/13f6dbf3-8eab-68e0-bdbe-f911fcfb31cc>
+  ImportedAssetIds:
+    ObjectPrefab: !<reference> 838d2959-1210-45e9-a898-f4f9108c14c1
+  ImporterName: ObjectPrefabImporter
+  PrimaryAsset: !<reference> 838d2959-1210-45e9-a898-f4f9108c14c1
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    ObjectPrefab: !<own> 94a15506-550c-4e68-8a73-ada9e5240d64
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/1471d238-605e-3301-b3d9-7ca7467d2709>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 731c1afb-aaaa-4f7e-97c8-bd20cd415c75
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 731c1afb-aaaa-4f7e-97c8-bd20cd415c75
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/14d2e645-f7cc-4460-4359-85bcfcccd48a>
+  PrefabRemaps:
+    []
+  Name: left_back_leg_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 37.875935, y: 1.917840, z: 42.907104}
+    Rotation: {x: -99.530739, y: -61.336506, z: 6.265603}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> 4f748930-20b8-4a2e-5325-6989b1c59df8
+  Components:
+    - !<own> 49767ed7-042c-4d83-630a-b39774ccb895
+- !<SceneObject/161c93b4-76ca-438f-4f35-5fdb36529750>
+  PrefabRemaps:
+    []
+  Name: right_front_leg_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 19.869593, y: 0.000000, z: 0.000000}
+    Rotation: {x: -2.271788, y: -0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> 7da12afa-1cee-439c-7c4a-d8e4a489039d
+  Components:
+    - !<own> 7bb96b58-cac0-4533-5768-b40fb5eb605d
+- !<SceneObject/16a1d814-a65a-42c3-6f64-4cf58eb04d2b>
+  PrefabRemaps:
+    []
+  Name: right_ear_04_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -23.328606, y: 0.000647, z: -0.000087}
+    Rotation: {x: -6.701417, y: -13.869755, z: 1.054699}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> f5acd99b-025b-4a4d-7043-e5376f6e03cd
+  Components:
+    - !<own> 7c07a339-3cb7-47f7-7c20-ab8475cef4bf
+- !<AssetImportMetadata/179e58b2-cd0c-87cf-6896-a16a216e2bdd>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 3e5bfb2e-0193-4da2-946f-0972a7eefa45
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 3e5bfb2e-0193-4da2-946f-0972a7eefa45
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/18ae5355-5364-4388-4f77-568feb0c6b15>
+  PrefabRemaps:
+    []
+  Name: component_594
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 1e6e5740-b127-440a-8bbc-d2e2c4316b9b
+    JUMP_1_60: !<reference> 7ebe96d0-83a3-40f0-aa5a-a3af635fb7e6
+- !<SceneObject/19ed7a0d-d671-41ba-4055-8421f8247c3d>
+  PrefabRemaps:
+    []
+  Name: right_ear_06_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -16.272867, y: -0.000604, z: -0.000016}
+    Rotation: {x: -10.569221, y: -21.610815, z: 2.507893}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> 97047b82-eca3-4913-6905-fec1b2a2ed49
+  Components:
+    - !<own> 2046327f-123d-419f-5f09-0771298743f5
+- !<AssetImportMetadata/1b18fb14-9525-bcd7-dce6-c8f101f70c94>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> f5292af2-fbba-40a7-bd1b-fe00ba187b1f
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> f5292af2-fbba-40a7-bd1b-fe00ba187b1f
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/1ba6d25a-2a40-4379-4742-bc19e9184c26>
+  PrefabRemaps:
+    []
+  Name: trunk_10_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 13.404984, y: 0.000000, z: 0.000000}
+    Rotation: {x: -0.072257, y: 4.412242, z: 7.513598}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9bf09080-73cb-43d8-43f9-b52f8da012bc
+  Components:
+    - !<own> f3f657a5-6ada-44df-7473-2c52117494d1
+- !<AssetImportMetadata/1c3482a3-9e49-e3df-4175-31915d3d9304>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 134b8cc8-60da-4341-a40c-e89878935f41
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 134b8cc8-60da-4341-a40c-e89878935f41
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/1cda1303-6b6e-43f1-53f5-6c8efb436c9e>
+  PrefabRemaps:
+    []
+  Name: left_ear_04_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 23.328926, y: 0.000000, z: 0.000000}
+    Rotation: {x: -0.252085, y: -11.748973, z: -2.236608}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> 39489f99-3958-4279-4da7-fa04023ed240
+  Components:
+    - !<own> bf7b907b-9af8-4e84-749d-3d2e5359b2d8
+- !<AssetImportMetadata/1fbf1187-7afe-819e-e297-71e3e07b91d9>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 4040bbde-70dc-4dfd-8423-c4f2ca3f4251
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 4040bbde-70dc-4dfd-8423-c4f2ca3f4251
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/1fe95db4-825d-471e-7d24-2bb278423ece>
+  PrefabRemaps:
+    []
+  Name: component_614
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> fd7243b3-4650-4a59-89b0-59543aff2df6
+    JUMP_1_60: !<reference> 6b536c5a-d37b-4108-93b8-d2b2bbe8a584
+- !<Animation/2046327f-123d-419f-5f09-0771298743f5>
+  PrefabRemaps:
+    []
+  Name: component_625
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> d7188b7b-5bd0-4063-b071-213ab20246af
+    JUMP_1_60: !<reference> e82fb476-6ec8-4741-acc7-7c424a463581
+- !<AssetImportMetadata/21424af6-5389-3e5e-3df8-9eb2de966964>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> ded94933-95b9-4913-bfe9-eed7836df5e9
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> ded94933-95b9-4913-bfe9-eed7836df5e9
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/26bb2431-42ff-339f-bf45-5eb997c6116d>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> f77c434c-a955-4442-bb46-34c074a9844e
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> f77c434c-a955-4442-bb46-34c074a9844e
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/26d387f3-fb8f-dadd-a7e1-9cb19da8268c>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> df15be5b-d95a-4848-856a-2aa0411651b9
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> df15be5b-d95a-4848-856a-2aa0411651b9
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/28ea2534-3a01-4589-608c-941be8077d27>
+  PrefabRemaps:
+    []
+  Name: left_front_leg_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 22.664305, y: 0.000000, z: 0.000000}
+    Rotation: {x: 3.823206, y: -0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> 087a99c2-fc25-4645-6840-333f0f22961a
+  Components:
+    - !<own> e3df7fe4-fcc3-453b-41b1-6207eb191598
+- !<Animation/29a7aa6b-de4a-487e-4ce1-c15f0909f793>
+  PrefabRemaps:
+    []
+  Name: component_638
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 32832bbb-06bd-45d7-b707-bb4be95011ff
+    JUMP_1_60: !<reference> 4daeb31e-69af-432c-80b2-ee35562773ee
+- !<Animation/2bdbb308-5a73-413c-6300-10b9fbbcef1b>
+  PrefabRemaps:
+    []
+  Name: component_598
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> fd482274-5231-4321-b256-fe88272c305c
+    JUMP_1_60: !<reference> a7050046-44e1-4a41-b702-af3e86fbf6d4
+- !<AssetImportMetadata/2c6cff7a-19b0-9346-4da9-cf91d08963cf>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 3ed8faf6-1183-4447-8306-76907171f404
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 3ed8faf6-1183-4447-8306-76907171f404
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/2d9e8bbc-ced2-ff9c-89e4-dcc662f5b05a>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 3ed92814-e115-4b04-9468-fd1eae24dff1
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 3ed92814-e115-4b04-9468-fd1eae24dff1
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/2efacc18-861f-4764-6ccf-497bebae3165>
+  PrefabRemaps:
+    []
+  Name: component_659
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 66779ef6-15a8-4e30-9161-5d1794c79c91
+    JUMP_1_60: !<reference> 459e7cc9-b6bd-407d-b1f6-377715b6f81a
+- !<SceneObject/3027f9b8-46a7-4b93-46fb-4f2aa637467f>
+  PrefabRemaps:
+    []
+  Name: right_front_leg_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -7.097054, y: 37.633396, z: 63.011745}
+    Rotation: {x: 12.766003, y: -57.748676, z: 163.682785}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> 161c93b4-76ca-438f-4f35-5fdb36529750
+  Components:
+    - !<own> 64de7994-9dcc-4bcc-6cc2-71108675732c
+- !<Animation/32eab901-8490-4fc7-452d-afae92f3effd>
+  PrefabRemaps:
+    []
+  Name: component_658
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 82d6b768-195a-4d84-9bbf-54991271b6f8
+    JUMP_1_60: !<reference> 4f929f4c-0561-4efe-86a6-06cb98016e35
+- !<SceneObject/3321313e-e980-4d9e-4784-31eb3e3de7bc>
+  PrefabRemaps:
+    []
+  Name: trunk_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 13.412775, y: 0.000000, z: 0.000000}
+    Rotation: {x: -0.211942, y: 3.372875, z: 5.097331}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> f1a8ba13-f34b-4792-6095-0e1b0435cb53
+  Components:
+    - !<own> 753f8b7e-3d23-4bc4-7597-f0353e3ab458
+- !<AssetImportMetadata/33a36102-c208-4535-9ccb-ae9a91b607a4>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 6cdd7a29-eb12-4acb-b61b-6eb81dd894ca
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 6cdd7a29-eb12-4acb-b61b-6eb81dd894ca
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/346fbd1b-79b0-4a41-563e-8a07fdbcebc2>
+  PrefabRemaps:
+    []
+  Name: component_624
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> a4d9318a-9f47-4361-a9e8-23b72148f8c2
+    JUMP_1_60: !<reference> 8678af51-b55c-4ed6-bc37-b8db19ba9410
+- !<AssetImportMetadata/36aac748-da8d-c5a7-93b6-7522eabba585>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> caf43d5d-ac67-49e7-961c-d345fed22638
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> caf43d5d-ac67-49e7-961c-d345fed22638
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/3730ebbc-33d1-c67f-5e1b-cb3fed2064a4>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 73960eb3-84d5-4236-a826-801904114828
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 73960eb3-84d5-4236-a826-801904114828
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/373de2b9-3bdc-d732-46b3-ddf4aafadbde>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 16cef454-5503-4b68-8ec9-2ea1519bb422
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 16cef454-5503-4b68-8ec9-2ea1519bb422
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/37e22617-fe93-40d8-4a59-7cce6439d7ff>
+  PrefabRemaps:
+    []
+  Name: left_back_foot_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 11.427226, y: 0.000000, z: 0.000000}
+    Rotation: {x: -28.540590, y: -63.605114, z: 3.949975}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 45110202-ba72-473a-5e29-00263ce40daa
+  Components:
+    - !<own> 673067f2-8984-48b5-79fb-539f3b279081
+- !<Animation/39304a03-50df-4190-44f9-bc9d29a34af4>
+  PrefabRemaps:
+    []
+  Name: component_641
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 973d6163-ca09-41e1-bc95-6385f36c5e14
+    JUMP_1_60: !<reference> c7dfe1f7-9670-4bc7-bc5d-02c3e1e0b2db
+- !<SceneObject/39489f99-3958-4279-4da7-fa04023ed240>
+  PrefabRemaps:
+    []
+  Name: left_ear_05_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 25.681330, y: 0.000000, z: 0.000000}
+    Rotation: {x: -0.681563, y: -15.542553, z: -0.152615}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> 674128be-1526-41bd-5d3d-3cf916ccb466
+  Components:
+    - !<own> 72a8cdf4-caf6-426f-4d6d-4634f2e93082
+- !<AssetImportMetadata/39648766-36ba-a2c0-b487-0389b64097e1>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> b24c8945-f23e-4c4f-b441-8d71dcb307f2
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> b24c8945-f23e-4c4f-b441-8d71dcb307f2
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/3e8b5e23-a947-2cbd-27ba-9483fb110a69>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 1f7dc90b-9302-4ade-9dc1-b4b23bdd8fa4
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 1f7dc90b-9302-4ade-9dc1-b4b23bdd8fa4
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/3f972b3d-ebfd-30b3-a6e0-afd475cf4b3d>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> ab2bfc90-41af-4c0c-8236-3256bd94a1f4
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> ab2bfc90-41af-4c0c-8236-3256bd94a1f4
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/3fc9dc6f-436d-8405-376d-d1b0e0db97a6>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> b667b3e2-b6c7-4c35-b0c1-ec8017935948
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> b667b3e2-b6c7-4c35-b0c1-ec8017935948
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/3ff07ab0-3452-d63b-f6de-ba0ee1b3bc72>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 6da36925-63bb-49bc-b2cd-1ddd394bfced
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 6da36925-63bb-49bc-b2cd-1ddd394bfced
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/40fce54e-6e08-0c5d-fd7f-98ca184ed201>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 7cc71abb-fd36-4728-8f77-f6ddec634ce6
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 7cc71abb-fd36-4728-8f77-f6ddec634ce6
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/4277cb64-6fd9-8d27-2458-d6e83932ba21>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> f5ff75be-8dd0-43dd-a3a1-281590dd33e9
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> f5ff75be-8dd0-43dd-a3a1-281590dd33e9
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/42df85c1-3a09-78ed-9a43-f0c704196f01>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 60039b70-fbe3-4508-8002-60e86080a4a4
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 60039b70-fbe3-4508-8002-60e86080a4a4
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/434e7114-3056-8ff2-02c7-8b59e337185b>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 61234621-e415-4687-a6d8-2c2b39c048f6
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 61234621-e415-4687-a6d8-2c2b39c048f6
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/437eb161-c864-4642-3fac-7bea3f845ba2>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 8e55f44c-88a3-428d-81d0-090678f2fd68
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 8e55f44c-88a3-428d-81d0-090678f2fd68
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/442edb0c-0e7d-6b76-ea16-bfaf768f9368>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> aab53185-f87c-413c-9222-5009f7c73dfd
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> aab53185-f87c-413c-9222-5009f7c73dfd
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/44a9b41a-9d8b-397a-e78d-587b53976456>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 61cdd134-8e31-4a82-adb3-dbcbfb4b1c28
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 61cdd134-8e31-4a82-adb3-dbcbfb4b1c28
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/44e8b672-46b4-d898-525e-352ddc47de62>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 2d587243-917d-4644-a7a2-ec786c6081dd
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 2d587243-917d-4644-a7a2-ec786c6081dd
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/44ecc4dc-cb9a-447e-4b04-5197d752fd27>
+  PrefabRemaps:
+    []
+  Name: component_655
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> fbb35954-3363-48d5-b141-265d7097d9ad
+    JUMP_1_60: !<reference> 52252acd-4725-46f9-9c8a-236ac99dc147
+- !<SceneObject/45110202-ba72-473a-5e29-00263ce40daa>
+  PrefabRemaps:
+    []
+  Name: left_back_toe_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 12.850381, y: 0.000000, z: 0.000000}
+    Rotation: {x: -0.000000, y: -0.169793, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    []
+  Components:
+    - !<own> ec55796a-9335-4307-5123-8346dcf20714
+- !<AssetImportMetadata/465804ab-1493-f1e9-4cb2-760e44975fb4>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 8bcf9915-e8e8-4ddf-b1bb-1fb9d2d1d3a5
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 8bcf9915-e8e8-4ddf-b1bb-1fb9d2d1d3a5
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/476df270-7c87-6db5-ffe1-320b16d68087>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 66779ef6-15a8-4e30-9161-5d1794c79c91
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 66779ef6-15a8-4e30-9161-5d1794c79c91
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/4944354e-93df-2514-990d-f65221630969>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> ce9bc095-e595-4eb0-8760-7ac60b4f22c2
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> ce9bc095-e595-4eb0-8760-7ac60b4f22c2
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/49767ed7-042c-4d83-630a-b39774ccb895>
+  PrefabRemaps:
+    []
+  Name: component_640
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 60039b70-fbe3-4508-8002-60e86080a4a4
+    JUMP_1_60: !<reference> 33cee96c-4ea4-41ff-b908-aeba49c12167
+- !<SceneObject/4b10c71a-bc91-4cbc-6cf0-5ef78b161f10>
+  PrefabRemaps:
+    []
+  Name: right_back_foot_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 7.820586, y: 0.000000, z: 0.000000}
+    Rotation: {x: -179.924423, y: -72.968758, z: 177.424744}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 8840d944-a3da-4aee-712f-5d118cf3aa8f
+  Components:
+    - !<own> d9f15501-623b-4944-4c1a-09b16c807fef
+- !<AssetImportMetadata/4bf10bf7-0e67-a2b6-b4e0-8367626529d1>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> fbb35954-3363-48d5-b141-265d7097d9ad
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> fbb35954-3363-48d5-b141-265d7097d9ad
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/4e208692-834e-242f-929e-b852c8c0bba1>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 93e3fbdc-d333-484a-a9ee-c06b0bcb0d61
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 93e3fbdc-d333-484a-a9ee-c06b0bcb0d61
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/4e7bf974-4f5a-420e-5e29-dfdf7146a54a>
+  PrefabRemaps:
+    []
+  Name: component_643
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 6cdd7a29-eb12-4acb-b61b-6eb81dd894ca
+    JUMP_1_60: !<reference> feb9dc6f-1528-4316-8e51-5a4536ff9b35
+- !<SceneObject/4f748930-20b8-4a2e-5325-6989b1c59df8>
+  PrefabRemaps:
+    []
+  Name: left_back_leg_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 12.915015, y: 0.000000, z: 0.000000}
+    Rotation: {x: -6.305413, y: -0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> 9d50e49e-7800-4b9f-7cb4-fb8c2c0cdee6
+  Components:
+    - !<own> 39304a03-50df-4190-44f9-bc9d29a34af4
+- !<Animation/4f9bd66c-0026-4f8d-71a5-6386f0f49e6d>
+  PrefabRemaps:
+    []
+  Name: component_596
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 4db5efb2-f7ce-429a-8f35-426bce153db8
+    JUMP_1_60: !<reference> e3f56139-ff7e-4cb8-bbe0-d774c7b05b2c
+- !<Animation/4fc39ca1-12f8-411b-784e-81f91d90de51>
+  PrefabRemaps:
+    []
+  Name: component_606
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> f201ce18-ad36-4c84-ac7a-ecf9fbd27d06
+    JUMP_1_60: !<reference> f3266caa-d63a-45d4-852d-818bf07c3025
+- !<AssetImportMetadata/506e4c94-b8ec-67d0-c668-dfa1a49e3890>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> e51fd007-b068-4ca2-a612-9f11798c5c4a
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> e51fd007-b068-4ca2-a612-9f11798c5c4a
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/50f445bb-526c-33b7-bfc8-dcd8a678d0e6>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> d7188b7b-5bd0-4063-b071-213ab20246af
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> d7188b7b-5bd0-4063-b071-213ab20246af
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/521c51f7-ac48-43b0-51e3-21028af28369>
+  PrefabRemaps:
+    []
+  Name: tail_09_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 7.818080, y: 0.000000, z: 0.000000}
+    Rotation: {x: 2.033658, y: -0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 6f727fbe-3c22-48e4-7c0f-aa3a5946786d
+- !<Animation/53171000-1b46-48ac-43c2-f79effcfa5aa>
+  PrefabRemaps:
+    []
+  Name: component_593
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> b4a706e2-9164-49b9-9f68-bf7386528052
+    JUMP_1_60: !<reference> ab2bfc90-41af-4c0c-8236-3256bd94a1f4
+- !<SceneObject/533561bc-b3c1-4a6a-621b-0729c57a2518>
+  PrefabRemaps:
+    []
+  Name: BACK_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 26.315584, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000137, y: 4.622203, z: 0.003402}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> 956d6795-39a9-4eb9-44aa-61a390452538
+  Components:
+    - !<own> 18ae5355-5364-4388-4f77-568feb0c6b15
+- !<SceneObject/53bee416-be67-4a68-4a42-6c83de064022>
+  PrefabRemaps:
+    []
+  Name: trunk_09_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 13.402462, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.225318, y: 5.544903, z: 12.085661}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 1ba6d25a-2a40-4379-4742-bc19e9184c26
+  Components:
+    - !<own> c2b59619-aa0a-4d91-6bea-6b08aa0810b9
+- !<AnimationMixer/5448eeb3-5421-428f-6af4-f9f51933f1d1>
+  PrefabRemaps:
+    []
+  Name: component_662
+  Enabled: true
+  Layers:
+    - !<reference> e83aaffc-e2da-4990-af08-4b407ce1cc24
+    - !<reference> 320e4a3f-1ec0-4aa5-8c45-74ea1165690d
+  Autoplay: true
+  Version: Legacy
+- !<AssetImportMetadata/5529ce38-e172-45f8-31fa-aa3c1e44f819>
+  ImportedAssetIds:
+    ShaderGraph: !<reference> 340396e5-d1bc-4619-b1e5-5366eda8d962
+  ImporterName: ShaderGraphPassImporter
+  PrimaryAsset: !<reference> 340396e5-d1bc-4619-b1e5-5366eda8d962
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/57db7bb8-4b27-4318-7617-f9854f9a1497>
+  PrefabRemaps:
+    []
+  Name: component_635
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 71f5e67b-bd12-4746-b115-df25465ed13c
+    JUMP_1_60: !<reference> 72e51943-ab1e-45db-91f7-f876dc753296
+- !<AssetImportMetadata/59161850-282b-2926-d9df-117f8071291e>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> da3188b3-7f3d-4beb-a361-ac1f642580a9
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> da3188b3-7f3d-4beb-a361-ac1f642580a9
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/59ae49d7-65d3-816b-66b3-5dc524a7aeff>
+  ImportedAssetIds:
+    NativePackageDescriptor: !<reference> b6ee3e74-dd1d-40d8-9bf8-75d5cb65ca9e
+  ImporterName: NativePackageDescriptorImporter
+  PrimaryAsset: !<reference> b6ee3e74-dd1d-40d8-9bf8-75d5cb65ca9e
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/5a3e6ac2-a9fd-79d5-0f71-28fcf5402dd9>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> f2d534af-b783-419c-96f8-6ce969b46890
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> f2d534af-b783-419c-96f8-6ce969b46890
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/5a4c72d4-8dce-487d-6837-688aa9836a10>
+  PrefabRemaps:
+    []
+  Name: right_front_low_leg_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 12.399337, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> aaa0f639-5c88-452a-69d5-bb551a6e8970
+  Components:
+    - !<own> 76a205f0-3ce2-4c24-7c59-0fa539462969
+- !<SceneObject/5d1c4905-fcd2-4d6a-68a1-5c7fb9513eae>
+  PrefabRemaps:
+    []
+  Name: right_back_leg_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 8.838801, y: 0.000000, z: 0.000000}
+    Rotation: {x: 19.155342, y: -0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> 9f74d1fb-d2fa-4d5a-4fa6-fc2b2d19bdf5
+  Components:
+    - !<own> 8d496a85-f089-435f-7b9d-23acc72f01ca
+- !<AssetImportMetadata/5ef73a17-4dc1-cdd8-784a-b59ec3669c47>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 32832bbb-06bd-45d7-b707-bb4be95011ff
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 32832bbb-06bd-45d7-b707-bb4be95011ff
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/5f4c783f-70de-4c67-6f53-66b25f09a49d>
+  PrefabRemaps:
+    []
+  Name: right_ear_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 104.894974, y: 97.135002, z: -26.297533}
+    Rotation: {x: -166.836029, y: -20.280283, z: -111.419807}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> 637adb12-7c47-4ba5-5d2d-1207c63eb36a
+  Components:
+    - !<own> b4a65959-5e51-48ab-4c7e-f68a035748ab
+- !<AssetImportMetadata/5faf8275-51d9-6c4e-2fbe-c6355fa5d290>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> dab8766a-5ce1-440c-9fd6-3dcf312ba982
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> dab8766a-5ce1-440c-9fd6-3dcf312ba982
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/601fed98-6df1-2ec4-4fed-35ccb14960cd>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 6c6d2722-b815-4a05-a686-ca815e57c28f
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 6c6d2722-b815-4a05-a686-ca815e57c28f
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/61a8a61a-b7d6-d5f3-2d1b-0d1da74cbf2e>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 7f219a98-faa5-468b-b33c-af565198d148
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 7f219a98-faa5-468b-b33c-af565198d148
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/62f6a6db-9815-691d-725f-4fdc57990648>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> df5987af-9c46-450f-85f5-0e216c754a53
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> df5987af-9c46-450f-85f5-0e216c754a53
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/637adb12-7c47-4ba5-5d2d-1207c63eb36a>
+  PrefabRemaps:
+    []
+  Name: right_ear_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -23.381321, y: 0.000162, z: 0.000071}
+    Rotation: {x: -2.156198, y: -4.542756, z: 4.297125}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> d3b03452-1f29-44f7-6344-473cf3a366d4
+  Components:
+    - !<own> de6f81ff-a8b9-4895-5dba-a0e296287b5b
+- !<AssetImportMetadata/64ac9c09-e820-e829-e1c1-a9e5e653217c>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 68d21939-db3e-4912-87d8-55e038f2307f
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 68d21939-db3e-4912-87d8-55e038f2307f
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/64de7994-9dcc-4bcc-6cc2-71108675732c>
+  PrefabRemaps:
+    []
+  Name: component_633
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> e51fd007-b068-4ca2-a612-9f11798c5c4a
+    JUMP_1_60: !<reference> 3f6b95d2-53bb-42b1-a859-345121837b87
+- !<AssetImportMetadata/65295691-6a2e-c333-4db6-1f6e9dad67ea>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> afafda1e-667c-47ea-8793-03f003ad976f
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> afafda1e-667c-47ea-8793-03f003ad976f
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/65940e7b-6712-d098-86d2-9adbba9a6a3e>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> ef899379-a209-42d1-9494-9868c7911541
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> ef899379-a209-42d1-9494-9868c7911541
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/6707c996-c77b-4971-533a-98da2deaec0c>
+  PrefabRemaps:
+    []
+  Name: component_597
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 3249b614-8577-4d95-9cef-89c86ef15daa
+    JUMP_1_60: !<reference> f5292af2-fbba-40a7-bd1b-fe00ba187b1f
+- !<Animation/673067f2-8984-48b5-79fb-539f3b279081>
+  PrefabRemaps:
+    []
+  Name: component_644
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 37ca512b-650c-40fb-9eba-170d0bb2a19f
+    JUMP_1_60: !<reference> 1f7dc90b-9302-4ade-9dc1-b4b23bdd8fa4
+- !<SceneObject/674128be-1526-41bd-5d3d-3cf916ccb466>
+  PrefabRemaps:
+    []
+  Name: left_ear_06_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 16.272568, y: 0.000000, z: 0.000000}
+    Rotation: {x: -0.153417, y: -18.343809, z: -3.802161}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> e8f51766-3521-4e1c-461b-8b72772f9a70
+  Components:
+    - !<own> 8163bdf9-033b-4e22-7bd6-599a786741bf
+- !<AssetImportMetadata/67749fff-87e8-804c-5cea-f344b8ccd663>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 72e51943-ab1e-45db-91f7-f876dc753296
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 72e51943-ab1e-45db-91f7-f876dc753296
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/68275f7f-ddaf-7d01-18c8-11d5e3b1ba41>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 240dd718-2289-4a5c-9866-c64b6f0536a1
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 240dd718-2289-4a5c-9866-c64b6f0536a1
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/68618e5d-fcf9-e880-ce0c-35c42553c92e>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 2ba7823f-8cb4-4aef-93e7-63827cee045f
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 2ba7823f-8cb4-4aef-93e7-63827cee045f
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/68e279a9-7449-d4e2-3b4e-2ce59a13978c>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 6de8449c-b854-4dbd-b820-5e00f60d55ed
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 6de8449c-b854-4dbd-b820-5e00f60d55ed
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/68ef7673-d4ca-4fa8-60a3-386b14d83fe0>
+  PrefabRemaps:
+    []
+  Name: back_Hips_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -7.516634, y: 0.069703, z: -4.551682}
+    Rotation: {x: 4.617249, y: 0.000000, z: -89.998306}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> 14d2e645-f7cc-4460-4359-85bcfcccd48a
+    - !<own> 034d006d-9d7f-4ba3-6197-550bc8033b5c
+    - !<own> 0aa700bc-866d-4436-41ee-96b69415c6a7
+  Components:
+    - !<own> 12713275-9b07-4b91-59fa-0f48cac667ce
+- !<AssetImportMetadata/6a07532c-2fe6-526d-88b8-82baa163a55f>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 94a3a13f-c528-4840-bb47-e580794c17dc
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 94a3a13f-c528-4840-bb47-e580794c17dc
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/6b401a82-45b2-fcc2-937a-2fd7206183bb>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 1f26ddca-e6e0-4fbf-ac38-f5e95c99d025
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 1f26ddca-e6e0-4fbf-ac38-f5e95c99d025
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/6bc2a218-0f67-452c-70d4-5322f296a6b1>
+  PrefabRemaps:
+    []
+  Name: component_629
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> f5001902-fcf6-42a7-b098-02a81a029150
+    JUMP_1_60: !<reference> 61234621-e415-4687-a6d8-2c2b39c048f6
+- !<AssetImportMetadata/6c31c795-4356-fd0e-841f-6b81309bf36b>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 8ef45a41-b204-4655-8bc4-af74e27f6054
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 8ef45a41-b204-4655-8bc4-af74e27f6054
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/6cc28fb6-024c-1989-8016-a1972bdd09af>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 477890e1-741b-471e-a13b-74fbd2283252
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 477890e1-741b-471e-a13b-74fbd2283252
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/6f274d6e-f3f0-4c07-61d8-f28e80849738>
+  PrefabRemaps:
+    []
+  Name: component_610
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> cf7beeb1-5279-41d1-8e74-5178fedda384
+    JUMP_1_60: !<reference> b24c8945-f23e-4c4f-b441-8d71dcb307f2
+- !<AssetImportMetadata/6f329e60-78ef-414e-861f-3763cd236530>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 37ca512b-650c-40fb-9eba-170d0bb2a19f
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 37ca512b-650c-40fb-9eba-170d0bb2a19f
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/6f727fbe-3c22-48e4-7c0f-aa3a5946786d>
+  PrefabRemaps:
+    []
+  Name: component_660
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 3ed92814-e115-4b04-9468-fd1eae24dff1
+    JUMP_1_60: !<reference> f853a2b9-b44b-4092-a326-62cadaabbcc7
+- !<Animation/6f988a41-12d8-46c4-5ebd-cb7bbe30cbfe>
+  PrefabRemaps:
+    []
+  Name: component_612
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 134b8cc8-60da-4341-a40c-e89878935f41
+    JUMP_1_60: !<reference> 0bfb2ed1-50e8-45b7-8a87-4d41a982bd99
+- !<Animation/708860f5-519d-40b4-71fc-05a160eaef49>
+  PrefabRemaps:
+    []
+  Name: component_631
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 4cb00126-3506-423f-b69b-a834dde33cf3
+    JUMP_1_60: !<reference> 93e3fbdc-d333-484a-a9ee-c06b0bcb0d61
+- !<SceneObject/7196293e-5f42-4c90-552d-b9ed8a2f464c>
+  PrefabRemaps:
+    []
+  Name: trunk_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 19.679480, y: 0.000000, z: 82.947250}
+    Rotation: {x: -102.323074, y: -53.177200, z: -165.297073}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> 3321313e-e980-4d9e-4784-31eb3e3de7bc
+  Components:
+    - !<own> b135c83d-2bcc-4a5c-5013-3f1891de7927
+- !<Animation/71d5aac7-1212-4348-483c-daec7860fbe6>
+  PrefabRemaps:
+    []
+  Name: component_603
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 477890e1-741b-471e-a13b-74fbd2283252
+    JUMP_1_60: !<reference> 73960eb3-84d5-4236-a826-801904114828
+- !<Animation/72a8cdf4-caf6-426f-4d6d-4634f2e93082>
+  PrefabRemaps:
+    []
+  Name: component_617
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> d4d3ddca-5292-4dc0-8a18-2250ec0e93ba
+    JUMP_1_60: !<reference> 2e2712ae-b687-4a14-acb3-cd3b7bc09d68
+- !<AssetImportMetadata/748ce8df-d1a0-6bba-b90c-a8e547c28d91>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 0f8ffe48-c156-412b-aba7-a45b35800273
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 0f8ffe48-c156-412b-aba7-a45b35800273
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/75029f1d-3952-af85-3767-c4a158c81a26>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 7ebe96d0-83a3-40f0-aa5a-a3af635fb7e6
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 7ebe96d0-83a3-40f0-aa5a-a3af635fb7e6
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/753f8b7e-3d23-4bc4-7597-f0353e3ab458>
+  PrefabRemaps:
+    []
+  Name: component_601
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> ef899379-a209-42d1-9494-9868c7911541
+    JUMP_1_60: !<reference> 6de8449c-b854-4dbd-b820-5e00f60d55ed
+- !<Animation/76a205f0-3ce2-4c24-7c59-0fa539462969>
+  PrefabRemaps:
+    []
+  Name: component_636
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 94a3a13f-c528-4840-bb47-e580794c17dc
+    JUMP_1_60: !<reference> b24c6b0d-5568-49ad-a0aa-00f9cc73f47c
+- !<AssetImportMetadata/7761c72b-948a-90f8-8c7e-f42e8d6385c8>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 05d3fec9-6133-43ee-9e24-7606e0911b23
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 05d3fec9-6133-43ee-9e24-7606e0911b23
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/77f63dcc-7c7d-426d-49fc-705c243a4ebb>
+  PrefabRemaps:
+    []
+  Name: component_619
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 8bcf9915-e8e8-4ddf-b1bb-1fb9d2d1d3a5
+    JUMP_1_60: !<reference> f85d5017-b52e-49cc-b777-3e008342d221
+- !<AssetImportMetadata/7b5532b9-e052-795a-2d71-b78840fce361>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 49b7ed44-104b-437f-80e9-90b4ffbf54ba
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 49b7ed44-104b-437f-80e9-90b4ffbf54ba
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/7bb96b58-cac0-4533-5768-b40fb5eb605d>
+  PrefabRemaps:
+    []
+  Name: component_634
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 08d45f65-bac2-4f5d-ab49-4e789ed33e5c
+    JUMP_1_60: !<reference> 01c5fefb-6dc0-4ca8-a2f2-3b6ab46ab98d
+- !<AssetImportMetadata/7bd18bdd-29da-6241-0c3e-dfae0c9dd1e9>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 332b9e21-3eeb-41ff-8f2a-56f487d35835
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 332b9e21-3eeb-41ff-8f2a-56f487d35835
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/7c01408b-4b18-4653-614d-71ff7153b393>
+  PrefabRemaps:
+    []
+  Name: ROOT_ALL
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> cbfd002c-ce49-4990-4208-7fd6104861fc
+  Components:
+    - !<own> 8bbfb737-89b8-412e-69b8-f387025e66cd
+- !<Animation/7c07a339-3cb7-47f7-7c20-ab8475cef4bf>
+  PrefabRemaps:
+    []
+  Name: component_623
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> dfed4ecb-9d04-4585-a6a3-ddf43c860b9b
+    JUMP_1_60: !<reference> 71d4e028-ff49-4c40-ab07-2c2cbf69c1c3
+- !<AssetImportMetadata/7cb4afa7-9f76-f53c-a609-c768cb71aca9>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 33cee96c-4ea4-41ff-b908-aeba49c12167
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 33cee96c-4ea4-41ff-b908-aeba49c12167
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/7da12afa-1cee-439c-7c4a-d8e4a489039d>
+  PrefabRemaps:
+    []
+  Name: right_front_knee_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 19.869593, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.004127, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 5a4c72d4-8dce-487d-6837-688aa9836a10
+  Components:
+    - !<own> 57db7bb8-4b27-4318-7617-f9854f9a1497
+- !<AssetImportMetadata/7e084bc4-04b3-57ff-5256-26f2ae420cb6>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> e3b4548c-e955-47b6-bb17-d152424c9e01
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> e3b4548c-e955-47b6-bb17-d152424c9e01
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/8163bdf9-033b-4e22-7bd6-599a786741bf>
+  PrefabRemaps:
+    []
+  Name: component_618
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 1f26ddca-e6e0-4fbf-ac38-f5e95c99d025
+    JUMP_1_60: !<reference> 332b9e21-3eeb-41ff-8f2a-56f487d35835
+- !<AssetImportMetadata/816bb780-f052-3495-1958-8e140f659353>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> a0a08ea1-66a2-4d3c-9f03-08f344cb738b
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> a0a08ea1-66a2-4d3c-9f03-08f344cb738b
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/822ef098-3659-4646-5836-d4a2e6863886>
+  PrefabRemaps:
+    []
+  Name: component_605
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 8cdc6446-2d26-49af-905c-f6adf4e88b66
+    JUMP_1_60: !<reference> 6c6d2722-b815-4a05-a686-ca815e57c28f
+- !<AssetImportMetadata/82a738cc-d1af-620c-ce23-7de737842607>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 4db5efb2-f7ce-429a-8f35-426bce153db8
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 4db5efb2-f7ce-429a-8f35-426bce153db8
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/8361aacf-c48b-c0c5-6765-ee467ae1b387>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> a63d84df-b79e-4c8b-87f3-7f3c02d27148
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> a63d84df-b79e-4c8b-87f3-7f3c02d27148
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/85acce4c-160e-7f00-3ea4-d596e40c31df>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 71f5e67b-bd12-4746-b115-df25465ed13c
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 71f5e67b-bd12-4746-b115-df25465ed13c
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/86e7fa50-5b86-1631-ebcf-6eeb5ac43cdc>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 93442610-a5ff-4636-95c8-df1caeb7e550
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 93442610-a5ff-4636-95c8-df1caeb7e550
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/871d0be8-1f19-4e74-7409-8452a41ae7e8>
+  PrefabRemaps:
+    []
+  Name: left_front_foot_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 14.143336, y: 0.000000, z: 0.000000}
+    Rotation: {x: -23.886599, y: -76.223091, z: 8.585112}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> b60e53e9-c71b-435e-55e2-ee93ef762f48
+  Components:
+    - !<own> 708860f5-519d-40b4-71fc-05a160eaef49
+- !<AssetImportMetadata/87344c27-6d46-ea21-63cb-a833148c7e37>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 8b61a256-826b-4dab-b135-f07e39329978
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 8b61a256-826b-4dab-b135-f07e39329978
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/87bdf7e6-41c7-b574-7239-66cc3612e393>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 01c5fefb-6dc0-4ca8-a2f2-3b6ab46ab98d
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 01c5fefb-6dc0-4ca8-a2f2-3b6ab46ab98d
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/87f5f2c2-224b-a727-ab29-ea1f9d60116d>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> bfe613da-6616-405e-a3a1-6a1488bec0fb
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> bfe613da-6616-405e-a3a1-6a1488bec0fb
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/88019730-3134-adff-4ef9-46a2e6eefa02>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 6b536c5a-d37b-4108-93b8-d2b2bbe8a584
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 6b536c5a-d37b-4108-93b8-d2b2bbe8a584
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/8840d944-a3da-4aee-712f-5d118cf3aa8f>
+  PrefabRemaps:
+    []
+  Name: right_back_toe_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 12.850381, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: -0.169799, z: -0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    []
+  Components:
+    - !<own> a1dc3b73-cb8a-4896-5674-fa14db48ae59
+- !<AssetImportMetadata/8a8230b1-bdee-2b21-dc54-4c433dc5912f>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 82d6b768-195a-4d84-9bbf-54991271b6f8
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 82d6b768-195a-4d84-9bbf-54991271b6f8
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/8a964547-9663-cb39-2750-5bf716977620>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 19c2bd96-2673-4094-b50d-440578cc4d7c
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 19c2bd96-2673-4094-b50d-440578cc4d7c
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/8bbfb737-89b8-412e-69b8-f387025e66cd>
+  PrefabRemaps:
+    []
+  Name: component_592
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 68d21939-db3e-4912-87d8-55e038f2307f
+    JUMP_1_60: !<reference> afafda1e-667c-47ea-8793-03f003ad976f
+- !<AssetImportMetadata/8c66402d-ee42-d1d7-9bb2-8da57df886bc>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 8678af51-b55c-4ed6-bc37-b8db19ba9410
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 8678af51-b55c-4ed6-bc37-b8db19ba9410
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/8d496a85-f089-435f-7b9d-23acc72f01ca>
+  PrefabRemaps:
+    []
+  Name: component_647
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> ad52b6f5-1515-446b-b209-cbab044194e1
+    JUMP_1_60: !<reference> f77c434c-a955-4442-bb46-34c074a9844e
+- !<AssetImportMetadata/8e63bd43-fd81-3f61-7387-75219eaff321>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 27a652d3-9624-4b9e-9dcc-233e595ac124
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 27a652d3-9624-4b9e-9dcc-233e595ac124
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/8e6568fc-86fd-4838-4fe0-5fd3702f1bc3>
+  PrefabRemaps:
+    []
+  Name: component_656
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 7cc71abb-fd36-4728-8f77-f6ddec634ce6
+    JUMP_1_60: !<reference> 40ddf41e-90ea-4d0b-b061-1ab98d16e6d4
+- !<AssetImportMetadata/8e8cebf3-1370-6201-9e67-f0127beddf0f>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> a4d9318a-9f47-4361-a9e8-23b72148f8c2
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> a4d9318a-9f47-4361-a9e8-23b72148f8c2
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/8ede022e-6bcc-4631-697c-35f686a6933d>
+  PrefabRemaps:
+    []
+  Name: component_599
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> da3188b3-7f3d-4beb-a361-ac1f642580a9
+    JUMP_1_60: !<reference> 6da36925-63bb-49bc-b2cd-1ddd394bfced
+- !<AssetImportMetadata/90742ec3-cb77-debf-fbdf-49164db8220c>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> f853a2b9-b44b-4092-a326-62cadaabbcc7
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> f853a2b9-b44b-4092-a326-62cadaabbcc7
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/91b25726-e87d-1a6a-e231-194fdf4a6be8>
+  ImportedAssetIds:
+    AnimationMixerLayer: !<reference> 320e4a3f-1ec0-4aa5-8c45-74ea1165690d
+  ImporterName: AnimationMixerLayerImporter
+  PrimaryAsset: !<reference> 320e4a3f-1ec0-4aa5-8c45-74ea1165690d
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/91c8bdd6-7150-9145-106b-fbf1391d2483>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> c7dfe1f7-9670-4bc7-bc5d-02c3e1e0b2db
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> c7dfe1f7-9670-4bc7-bc5d-02c3e1e0b2db
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/9219af43-bbe2-388b-ee72-a6549a19562d>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 152b5370-1292-4532-8796-2252bc794004
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 152b5370-1292-4532-8796-2252bc794004
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/92d37692-f966-8304-4d8a-2c407a8ac494>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 6dd672f2-eedd-4e72-9b75-6911cb46099e
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 6dd672f2-eedd-4e72-9b75-6911cb46099e
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/93884ef5-7ee5-4107-7445-79e81a3dc682>
+  PrefabRemaps:
+    []
+  Name: Chest_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 22.985125, y: 0.000000, z: 0.000000}
+    Rotation: {x: -0.000000, y: 0.307218, z: -0.001768}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> 061a582d-8d03-4508-65d5-e4a183f3d60e
+    - !<own> c3cdba8c-fc64-43b1-42c6-4b423ab6d285
+    - !<own> 3027f9b8-46a7-4b93-46fb-4f2aa637467f
+  Components:
+    - !<own> 6707c996-c77b-4971-533a-98da2deaec0c
+- !<AssetImportMetadata/9471dfd8-3bb5-bece-1efe-0d2485344272>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 4aa609e5-f246-49de-865a-f267016a717f
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 4aa609e5-f246-49de-865a-f267016a717f
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ObjectPrefabAssetData/94a15506-550c-4e68-8a73-ada9e5240d64>
+  Prototype: !<ObjectOwner/9c371ce9-ef86-4686-a799-40c05ee55b01>
+    PackagePath: ""
+    objects:
+      - !<own> d2b6ff66-54b3-4d58-43aa-85704b5fe99a
+- !<SceneObject/956d6795-39a9-4eb9-44aa-61a390452538>
+  PrefabRemaps:
+    []
+  Name: BACK_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 26.315628, y: 0.000000, z: 0.000000}
+    Rotation: {x: -0.000401, y: 13.039550, z: -0.003513}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> b63b4943-3a71-4d19-4e91-397b8ace4b90
+  Components:
+    - !<own> dd128c23-d70f-4f76-6d86-ee515e687f7f
+- !<AssetImportMetadata/95b7fa1a-9bfb-1605-3b45-c4091d8a59cc>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 4daeb31e-69af-432c-80b2-ee35562773ee
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 4daeb31e-69af-432c-80b2-ee35562773ee
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/97047b82-eca3-4913-6905-fec1b2a2ed49>
+  PrefabRemaps:
+    []
+  Name: right_ear_07_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -13.861666, y: 0.000056, z: 0.000102}
+    Rotation: {x: 0.000000, y: -0.000000, z: -20.224857}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    []
+  Components:
+    - !<own> cb504151-1d27-402d-5810-76cc83d93712
+- !<AssetImportMetadata/97586879-91a3-9830-1245-2aaeb9490938>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 060bfe21-5cbe-431f-a3ce-3f487d479416
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 060bfe21-5cbe-431f-a3ce-3f487d479416
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/993b7f4e-ed30-464b-6a30-aae8fa9888c7>
+  PrefabRemaps:
+    []
+  Name: trunk_12_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 13.386351, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.642288, y: 8.284173, z: 13.802556}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> cbbcdb4b-c82a-46fb-7999-dd04ca30cc7d
+  Components:
+    - !<own> ba14f881-1d2e-4ff5-7102-15fdc60b6052
+- !<AssetImportMetadata/9a30827d-88f8-3463-5d3e-b6fb47b85feb>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> b99796c0-64e1-45e7-87b5-205f989e3dd0
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> b99796c0-64e1-45e7-87b5-205f989e3dd0
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/9bf09080-73cb-43d8-43f9-b52f8da012bc>
+  PrefabRemaps:
+    []
+  Name: trunk_11_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 13.413558, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.036649, y: 5.133983, z: 8.876855}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 993b7f4e-ed30-464b-6a30-aae8fa9888c7
+  Components:
+    - !<own> 6f274d6e-f3f0-4c07-61d8-f28e80849738
+- !<AssetImportMetadata/9c0859fc-6d5f-a999-2567-eee7e610fd66>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> b24c6b0d-5568-49ad-a0aa-00f9cc73f47c
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> b24c6b0d-5568-49ad-a0aa-00f9cc73f47c
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/9ce2ff14-1712-fd7c-3cec-3c30db5d77e1>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 08d45f65-bac2-4f5d-ab49-4e789ed33e5c
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 08d45f65-bac2-4f5d-ab49-4e789ed33e5c
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/9d50e49e-7800-4b9f-7cb4-fb8c2c0cdee6>
+  PrefabRemaps:
+    []
+  Name: left_back_knee_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 12.915015, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000027, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> f85d74aa-3ad7-4169-7b19-bd2d08d4f93e
+  Components:
+    - !<own> b4a3d964-454b-4310-55c0-702e1243f011
+- !<SceneObject/9f74d1fb-d2fa-4d5a-4fa6-fc2b2d19bdf5>
+  PrefabRemaps:
+    []
+  Name: right_back_knee_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 8.838801, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 48.825363, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> ee54cacf-e05c-42a3-4099-595b3500171a
+  Components:
+    - !<own> a35b0d18-e22c-4168-651e-ea57ff3704c3
+- !<Animation/a02574bc-b4a3-4f7c-55fe-38bcb701ff66>
+  PrefabRemaps:
+    []
+  Name: component_649
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 7f219a98-faa5-468b-b33c-af565198d148
+    JUMP_1_60: !<reference> 0f8ffe48-c156-412b-aba7-a45b35800273
+- !<Animation/a1dc3b73-cb8a-4896-5674-fa14db48ae59>
+  PrefabRemaps:
+    []
+  Name: component_651
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 653af3a1-ff8f-46a8-ac8c-c216f3fe1648
+    JUMP_1_60: !<reference> bc2b1f56-fe0f-43be-b78b-89ac82609ad7
+- !<Animation/a35b0d18-e22c-4168-651e-ea57ff3704c3>
+  PrefabRemaps:
+    []
+  Name: component_648
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 19c2bd96-2673-4094-b50d-440578cc4d7c
+    JUMP_1_60: !<reference> 060bfe21-5cbe-431f-a3ce-3f487d479416
+- !<AssetImportMetadata/a3a765ab-8bf6-6ce2-e4e4-af7a462a6c88>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> e3f56139-ff7e-4cb8-bbe0-d774c7b05b2c
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> e3f56139-ff7e-4cb8-bbe0-d774c7b05b2c
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/a59b98cb-2ccc-130f-b170-8272fd8a2977>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> fd482274-5231-4321-b256-fe88272c305c
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> fd482274-5231-4321-b256-fe88272c305c
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/a6aba9ba-f149-30ba-1d1a-2eef0d6c29d7>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> ad52b6f5-1515-446b-b209-cbab044194e1
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> ad52b6f5-1515-446b-b209-cbab044194e1
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/a6e5f720-4983-9477-9b49-51dc17e14ea7>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 52252acd-4725-46f9-9c8a-236ac99dc147
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 52252acd-4725-46f9-9c8a-236ac99dc147
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/a75ec4e5-80a0-4198-6e75-61625f7cce0c>
+  PrefabRemaps:
+    []
+  Name: component_652
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 8ef45a41-b204-4655-8bc4-af74e27f6054
+    JUMP_1_60: !<reference> 3e5bfb2e-0193-4da2-946f-0972a7eefa45
+- !<AssetImportMetadata/a9445911-037c-4db2-a41d-7bf769b333d5>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> b97c4b7b-4f88-4455-a7a6-18822c5253c0
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> b97c4b7b-4f88-4455-a7a6-18822c5253c0
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/aa129b02-e557-78f9-86da-64fb4cdd659f>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 2ad127f9-1502-44a5-9828-0ce1c3fc1224
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 2ad127f9-1502-44a5-9828-0ce1c3fc1224
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/aa18c12d-7509-4107-5f8b-b42c3fd3f28f>
+  PrefabRemaps:
+    []
+  Name: component_654
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 2ad127f9-1502-44a5-9828-0ce1c3fc1224
+    JUMP_1_60: !<reference> 4ed35c2f-0d60-490e-942e-6378c11e431e
+- !<SceneObject/aaa0f639-5c88-452a-69d5-bb551a6e8970>
+  PrefabRemaps:
+    []
+  Name: right_front_foot_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 12.399337, y: 0.000000, z: 0.000000}
+    Rotation: {x: 14.095020, y: -76.022438, z: -5.055579}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 0925e3be-cd3f-485e-6a70-e2d215bb7980
+  Components:
+    - !<own> f4ae98dd-247b-4204-413e-754a439c3cc5
+- !<AssetImportMetadata/aac9d0fe-9124-90a7-aaa8-b2dd91e6baec>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> f201ce18-ad36-4c84-ac7a-ecf9fbd27d06
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> f201ce18-ad36-4c84-ac7a-ecf9fbd27d06
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/abb80ceb-184c-4ead-5902-0c7c37426b95>
+  PrefabRemaps:
+    []
+  Name: trunk_08_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 13.387786, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.365773, y: 7.806066, z: 10.638263}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 53bee416-be67-4a68-4a42-6c83de064022
+  Components:
+    - !<own> ca24266b-560b-45fd-482e-0f2da0610668
+- !<AssetImportMetadata/abe9cb72-d958-ab4d-8d63-97d84195827d>
+  ImportedAssetIds:
+    Texture: !<reference> c401d0f9-8b5f-446e-bc12-73e5198d5634
+  ImporterName: FileTextureImporter
+  PrimaryAsset: !<reference> c401d0f9-8b5f-446e-bc12-73e5198d5634
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/ad301294-e66f-4e8c-6ede-de62e797c7f8>
+  PrefabRemaps:
+    []
+  Name: trunk_07_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 13.325109, y: 0.000000, z: 0.000000}
+    Rotation: {x: 1.463577, y: 19.165932, z: 10.782694}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> abb80ceb-184c-4ead-5902-0c7c37426b95
+  Components:
+    - !<own> 4fc39ca1-12f8-411b-784e-81f91d90de51
+- !<Animation/af8f46f5-91c6-41f1-7a98-6d2d654824cc>
+  PrefabRemaps:
+    []
+  Name: component_627
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> caf43d5d-ac67-49e7-961c-d345fed22638
+    JUMP_1_60: !<reference> 2ba7823f-8cb4-4aef-93e7-63827cee045f
+- !<AssetImportMetadata/b05bf50a-e65e-2103-bdad-6a3158a919a8>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 3ac42976-d932-496a-a0da-d0801fa8d792
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 3ac42976-d932-496a-a0da-d0801fa8d792
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/b0cc5e68-82dc-1682-3144-e067ebaf4b8d>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 6644b693-ca40-492d-ad37-2a5c4e464c10
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 6644b693-ca40-492d-ad37-2a5c4e464c10
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/b135c83d-2bcc-4a5c-5013-3f1891de7927>
+  PrefabRemaps:
+    []
+  Name: component_600
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 3ac42976-d932-496a-a0da-d0801fa8d792
+    JUMP_1_60: !<reference> 27a652d3-9624-4b9e-9dcc-233e595ac124
+- !<SceneObject/b4391c4d-383f-4eca-4a9c-23d825c6648f>
+  PrefabRemaps:
+    []
+  Name: left_ear_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 23.381601, y: 0.000000, z: 0.000000}
+    Rotation: {x: -0.097745, y: -3.828089, z: 3.499533}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> ef1d501a-29a7-4353-7e29-2c4a62560ced
+  Components:
+    - !<own> 1fe95db4-825d-471e-7d24-2bb278423ece
+- !<Animation/b4a3d964-454b-4310-55c0-702e1243f011>
+  PrefabRemaps:
+    []
+  Name: component_642
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 418789d2-45ec-43c3-83e3-77a70c44fbe9
+    JUMP_1_60: !<reference> 1117db10-9e3b-4f34-a820-654a9a5e7548
+- !<Animation/b4a65959-5e51-48ab-4c7e-f68a035748ab>
+  PrefabRemaps:
+    []
+  Name: component_620
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> b667b3e2-b6c7-4c35-b0c1-ec8017935948
+    JUMP_1_60: !<reference> 05d3fec9-6133-43ee-9e24-7606e0911b23
+- !<AssetImportMetadata/b4c6641c-2635-1a38-e490-52a839eebcbc>
+  ImportedAssetIds:
+    Material: !<reference> 0b4efac8-93da-4435-bee4-a3a963750d7c
+  ImporterName: MaterialImporter
+  PrimaryAsset: !<reference> 0b4efac8-93da-4435-bee4-a3a963750d7c
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/b4dad961-416e-4276-0a4c-ccd4e7424207>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 40ddf41e-90ea-4d0b-b061-1ab98d16e6d4
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 40ddf41e-90ea-4d0b-b061-1ab98d16e6d4
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/b5c36260-acb2-4e93-5e4d-6e158cebbd62>
+  PrefabRemaps:
+    []
+  Name: tail_02_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 7.854671, y: 0.000000, z: 0.000000}
+    Rotation: {x: 2.137394, y: -6.241397, z: -1.902524}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> ffffa22c-6d0a-4e7a-618a-e3772e603c59
+  Components:
+    - !<own> c66967fa-2595-40b8-686b-aaa4f8cfcf60
+- !<SceneObject/b60e53e9-c71b-435e-55e2-ee93ef762f48>
+  PrefabRemaps:
+    []
+  Name: left_front_toe_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 17.828630, y: 0.000000, z: 0.000000}
+    Rotation: {x: -0.000000, y: -11.468522, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    []
+  Components:
+    - !<own> cd2f403a-493c-4640-4541-34384f087b1e
+- !<AssetImportMetadata/b61cb5b7-5682-e6d9-0e26-d1504ee4e812>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 004f41f4-835d-4e85-83d8-e69afa2516c8
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 004f41f4-835d-4e85-83d8-e69afa2516c8
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/b63236c3-323e-c346-94ab-a562403bcc88>
+  ImportedAssetIds:
+    Texture: !<reference> 47c64f92-c230-43ba-be83-aa4d120096a7
+  ImporterName: FileTextureImporter
+  PrimaryAsset: !<reference> 47c64f92-c230-43ba-be83-aa4d120096a7
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/b63b4943-3a71-4d19-4e91-397b8ace4b90>
+  PrefabRemaps:
+    []
+  Name: Chest_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 22.985168, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000126, y: 4.079050, z: 0.003539}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> 93884ef5-7ee5-4107-7445-79e81a3dc682
+  Components:
+    - !<own> 4f9bd66c-0026-4f8d-71a5-6386f0f49e6d
+- !<AssetImportMetadata/b648e4a9-e5df-9742-1880-ca5e43d5ab18>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 0bfb2ed1-50e8-45b7-8a87-4d41a982bd99
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 0bfb2ed1-50e8-45b7-8a87-4d41a982bd99
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/b66dd663-912b-0704-c2f5-5f55e15b9535>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 973d6163-ca09-41e1-bc95-6385f36c5e14
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 973d6163-ca09-41e1-bc95-6385f36c5e14
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/b68b9695-920b-e39f-331d-dc66a79668ca>
+  ImportedAssetIds:
+    FileMesh: !<reference> d66a94d6-0925-4c3d-b328-c0c7bbfe6040
+  ImporterName: FileMeshImporter
+  PrimaryAsset: !<reference> d66a94d6-0925-4c3d-b328-c0c7bbfe6040
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<FileMeshImporterSettings>
+    ModifiedVertexFormats:
+      boneData: Float
+      normal: Float
+      position: Float
+      tangent: Float
+      texture0: Float
+  CompressionSettings: !<SingleCompressionSettings>
+    CompressorName: None
+    CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/b87f1ec6-c844-1422-5aaa-3fb4269f77a0>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 05c07832-1610-42d7-83fd-69c48aa26941
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 05c07832-1610-42d7-83fd-69c48aa26941
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/ba14f881-1d2e-4ff5-7102-15fdc60b6052>
+  PrefabRemaps:
+    []
+  Name: component_611
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> ded94933-95b9-4913-bfe9-eed7836df5e9
+    JUMP_1_60: !<reference> 111bf80c-8dfd-4a96-9ca0-be8d58c4d479
+- !<AssetImportMetadata/bbda30fc-a55b-4d7e-756c-6bdd7d4f54a5>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> f5001902-fcf6-42a7-b098-02a81a029150
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> f5001902-fcf6-42a7-b098-02a81a029150
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/bc96aff7-2cd6-8018-55d9-44e3d271ccc3>
+  ImportedAssetIds:
+    Texture: !<reference> d04a3936-c6b3-48a7-8948-4bad9b87bbf7
+  ImporterName: FileTextureImporter
+  PrimaryAsset: !<reference> d04a3936-c6b3-48a7-8948-4bad9b87bbf7
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/bdbf9ef1-70ff-f0d9-c81d-7ad62bc30e8c>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 4f929f4c-0561-4efe-86a6-06cb98016e35
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 4f929f4c-0561-4efe-86a6-06cb98016e35
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/be4910b2-18f9-08fb-4825-6cf815546169>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> b4a706e2-9164-49b9-9f68-bf7386528052
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> b4a706e2-9164-49b9-9f68-bf7386528052
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/be5e4ea0-5f99-70b7-bb02-5f0c5517154c>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> d5ba4205-9cfc-416f-b108-e35f6a6a5e6c
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> d5ba4205-9cfc-416f-b108-e35f6a6a5e6c
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/bf7b907b-9af8-4e84-749d-3d2e5359b2d8>
+  PrefabRemaps:
+    []
+  Name: component_616
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 6644b693-ca40-492d-ad37-2a5c4e464c10
+    JUMP_1_60: !<reference> f3b75be1-d8f1-4a48-b499-bed0ae48df6c
+- !<AssetImportMetadata/bfede2ff-d5b0-b849-90de-9939167d6362>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 4cb00126-3506-423f-b69b-a834dde33cf3
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 4cb00126-3506-423f-b69b-a834dde33cf3
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/c0f6369c-ce3e-6293-3909-ad043a47be65>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> feb9dc6f-1528-4316-8e51-5a4536ff9b35
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> feb9dc6f-1528-4316-8e51-5a4536ff9b35
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/c1210474-aa88-22ee-0673-0ee2d7567914>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> c015fec5-6fdf-40ea-ad03-f3621663f532
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> c015fec5-6fdf-40ea-ad03-f3621663f532
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/c12daef5-557c-bd02-fac6-5bc99fa170f1>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> d4d3ddca-5292-4dc0-8a18-2250ec0e93ba
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> d4d3ddca-5292-4dc0-8a18-2250ec0e93ba
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/c2aa337d-5416-4a01-7923-b4e7b7506cf5>
+  PrefabRemaps:
+    []
+  Name: trunk_05_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 13.412627, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.095698, y: 3.240588, z: 16.078445}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d1bfc9b9-7256-428d-6ed2-20f821514185
+  Components:
+    - !<own> feb55231-4556-499e-633f-9b28df4685a7
+- !<Animation/c2b59619-aa0a-4d91-6bea-6b08aa0810b9>
+  PrefabRemaps:
+    []
+  Name: component_608
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 8b61a256-826b-4dab-b135-f07e39329978
+    JUMP_1_60: !<reference> f2d534af-b783-419c-96f8-6ce969b46890
+- !<SceneObject/c3cdba8c-fc64-43b1-42c6-4b423ab6d285>
+  PrefabRemaps:
+    []
+  Name: left_front_leg_01_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -7.097054, y: -37.633392, z: 63.011745}
+    Rotation: {x: -20.726761, y: -55.862774, z: -153.274353}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> 28ea2534-3a01-4589-608c-941be8077d27
+  Components:
+    - !<own> af8f46f5-91c6-41f1-7a98-6d2d654824cc
+- !<Animation/c66967fa-2595-40b8-686b-aaa4f8cfcf60>
+  PrefabRemaps:
+    []
+  Name: component_653
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 2d587243-917d-4644-a7a2-ec786c6081dd
+    JUMP_1_60: !<reference> d1558478-92ad-4164-9481-89efa45b662b
+- !<AssetImportMetadata/c6cb0bf8-f38c-9d63-4092-d41131b87064>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 2e2712ae-b687-4a14-acb3-cd3b7bc09d68
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 2e2712ae-b687-4a14-acb3-cd3b7bc09d68
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/c8989851-56ae-9d08-9c02-6c499446643c>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 9c8f17c9-dfb7-4bd9-a52c-b86edf648010
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 9c8f17c9-dfb7-4bd9-a52c-b86edf648010
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/c92a1459-1d6f-0af0-98c4-cfaea6ef8e32>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> a7050046-44e1-4a41-b702-af3e86fbf6d4
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> a7050046-44e1-4a41-b702-af3e86fbf6d4
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/c9434a85-8a47-59c4-7f47-594b44778e87>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 3249b614-8577-4d95-9cef-89c86ef15daa
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 3249b614-8577-4d95-9cef-89c86ef15daa
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/ca24266b-560b-45fd-482e-0f2da0610668>
+  PrefabRemaps:
+    []
+  Name: component_607
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> c015fec5-6fdf-40ea-ad03-f3621663f532
+    JUMP_1_60: !<reference> 60523d02-c6a6-41a3-9fa2-7d0bcdcf7f40
+- !<Animation/cb504151-1d27-402d-5810-76cc83d93712>
+  PrefabRemaps:
+    []
+  Name: component_626
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> bfe613da-6616-405e-a3a1-6a1488bec0fb
+    JUMP_1_60: !<reference> c31805de-972e-4f3e-b9f7-05cb2e1d11a8
+- !<AssetImportMetadata/cb6d6d5e-6341-fb22-a064-a667300f7e63>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 1117db10-9e3b-4f34-a820-654a9a5e7548
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 1117db10-9e3b-4f34-a820-654a9a5e7548
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/cb7c3758-c7c8-4e64-5f8d-6adf3f30fc6f>
+  PrefabRemaps:
+    []
+  Name: trunk_04_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 13.379981, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.507135, y: 6.591966, z: 15.007907}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> c2aa337d-5416-4a01-7923-b4e7b7506cf5
+  Components:
+    - !<own> 71d5aac7-1212-4348-483c-daec7860fbe6
+- !<AssetImportMetadata/cbb625bf-f6b3-2032-f4c5-2eb143bf0423>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> bc2b1f56-fe0f-43be-b78b-89ac82609ad7
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> bc2b1f56-fe0f-43be-b78b-89ac82609ad7
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/cbbcdb4b-c82a-46fb-7999-dd04ca30cc7d>
+  PrefabRemaps:
+    []
+  Name: trunk_14_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 13.170927, y: 0.000000, z: 0.000000}
+    Rotation: {x: -0.362119, y: -0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 6f988a41-12d8-46c4-5ebd-cb7bbe30cbfe
+- !<SceneObject/cbfc24f5-1e6b-4868-5be8-0318d1a1c31f>
+  PrefabRemaps:
+    []
+  Name: elephant_med
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> ce9de8d6-2eaa-46c9-48bd-e6c727591ae3
+- !<SceneObject/cbfd002c-ce49-4990-4208-7fd6104861fc>
+  PrefabRemaps:
+    []
+  Name: COG_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -1.181122, y: 84.754555, z: -104.692497}
+    Rotation: {x: 0.006529, y: -75.438316, z: 89.993263}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> 533561bc-b3c1-4a6a-621b-0729c57a2518
+    - !<own> 68ef7673-d4ca-4fa8-60a3-386b14d83fe0
+  Components:
+    - !<own> 53171000-1b46-48ac-43c2-f79effcfa5aa
+- !<Animation/cd2f403a-493c-4640-4541-34384f087b1e>
+  PrefabRemaps:
+    []
+  Name: component_632
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> df5987af-9c46-450f-85f5-0e216c754a53
+    JUMP_1_60: !<reference> 240dd718-2289-4a5c-9866-c64b6f0536a1
+- !<AssetImportMetadata/cd7f755f-006d-8859-0ed2-b35cce808905>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 2a545069-dc55-4644-a232-ca5caa809b94
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 2a545069-dc55-4644-a232-ca5caa809b94
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<RenderMeshVisual/ce9de8d6-2eaa-46c9-48bd-e6c727591ae3>
+  PrefabRemaps:
+    []
+  Name: component_590
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: Caster
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0b4efac8-93da-4435-bee4-a3a963750d7c
+  Mesh: !<reference> d66a94d6-0925-4c3d-b328-c0c7bbfe6040
+  Skin: !<reference> e12e4697-55a9-4ab3-6c65-0bca2047ae2b
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<AssetImportMetadata/d1a699de-cd70-be50-0f14-b77ef272d5a1>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> c31805de-972e-4f3e-b9f7-05cb2e1d11a8
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> c31805de-972e-4f3e-b9f7-05cb2e1d11a8
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/d1bfc9b9-7256-428d-6ed2-20f821514185>
+  PrefabRemaps:
+    []
+  Name: trunk_06_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 13.401291, y: 0.000000, z: 0.000000}
+    Rotation: {x: 1.447158, y: 16.233570, z: 12.635596}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> ad301294-e66f-4e8c-6ede-de62e797c7f8
+  Components:
+    - !<own> 822ef098-3659-4646-5836-d4a2e6863886
+- !<SceneObject/d1c8da0e-ad82-4e1b-56e3-5bd28ce39da7>
+  PrefabRemaps:
+    []
+  Name: head_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 12.881166, y: -0.000002, z: 0.000000}
+    Rotation: {x: -0.418956, y: 19.535538, z: 0.150246}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> 7196293e-5f42-4c90-552d-b9ed8a2f464c
+    - !<own> 12aaa7cb-9f3a-4405-6ff8-003c6b1f8f6c
+    - !<own> 5f4c783f-70de-4c67-6f53-66b25f09a49d
+  Components:
+    - !<own> 8ede022e-6bcc-4631-697c-35f686a6933d
+- !<Animation/d1eeeddf-b448-4d65-7724-1fb7bbe8c339>
+  PrefabRemaps:
+    []
+  Name: component_657
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 3ed8faf6-1183-4447-8306-76907171f404
+    JUMP_1_60: !<reference> 753139dd-d6fd-4134-9119-b76f864c1f22
+- !<AssetImportMetadata/d1f5fc1d-0d64-0dd1-9d48-dbf35d5f04d5>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> fd7243b3-4650-4a59-89b0-59543aff2df6
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> fd7243b3-4650-4a59-89b0-59543aff2df6
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/d2b6ff66-54b3-4d58-43aa-85704b5fe99a>
+  PrefabRemaps:
+    []
+  Name: Elephant__PLACE_IN_SCENE
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: -40.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 0.080000, y: 0.080000, z: 0.080000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> cbfc24f5-1e6b-4868-5be8-0318d1a1c31f
+    - !<own> 7c01408b-4b18-4653-614d-71ff7153b393
+  Components:
+    - !<own> e12e4697-55a9-4ab3-6c65-0bca2047ae2b
+    - !<own> 5448eeb3-5421-428f-6af4-f9f51933f1d1
+- !<AssetImportMetadata/d35dfb7c-f01d-0f7c-a298-3bd31d67797a>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 76023e04-aa43-4579-8587-ff70786fe9a0
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 76023e04-aa43-4579-8587-ff70786fe9a0
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/d3b03452-1f29-44f7-6344-473cf3a366d4>
+  PrefabRemaps:
+    []
+  Name: right_ear_03_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -19.514189, y: -0.000696, z: 0.000023}
+    Rotation: {x: -4.470270, y: -8.932158, z: 2.167003}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> 16a1d814-a65a-42c3-6f64-4cf58eb04d2b
+  Components:
+    - !<own> 0da6a7cc-74de-450e-77bc-8f6b94e6fab1
+- !<SceneObject/d3d30b0a-c4bd-44d4-6eb5-cd715a3bc2be>
+  PrefabRemaps:
+    []
+  Name: tail_06_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 7.847259, y: 0.000000, z: 0.000000}
+    Rotation: {x: 2.242195, y: -6.996071, z: -3.410462}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> ea780ad8-1213-4455-75ac-da96e0e1d4f4
+  Components:
+    - !<own> d1eeeddf-b448-4d65-7724-1fb7bbe8c339
+- !<AssetImportMetadata/d3ffade4-8d88-8cd5-73a8-f8a1bb01b2df>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 653af3a1-ff8f-46a8-ac8c-c216f3fe1648
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 653af3a1-ff8f-46a8-ac8c-c216f3fe1648
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/d4180ef5-64b9-4453-563a-ab4c871bfa3c>
+  PrefabRemaps:
+    []
+  Name: tail_08_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 7.826849, y: 0.000000, z: 0.000000}
+    Rotation: {x: 2.116282, y: -0.718456, z: -13.120390}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 521c51f7-ac48-43b0-51e3-21028af28369
+  Components:
+    - !<own> 2efacc18-861f-4764-6ccf-497bebae3165
+- !<AssetImportMetadata/d7866bfd-8132-b739-5b86-df5a903ea641>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> d1558478-92ad-4164-9481-89efa45b662b
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> d1558478-92ad-4164-9481-89efa45b662b
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/d8cb4478-95a8-0717-01af-9b023c6750fe>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 418789d2-45ec-43c3-83e3-77a70c44fbe9
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 418789d2-45ec-43c3-83e3-77a70c44fbe9
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/d9f15501-623b-4944-4c1a-09b16c807fef>
+  PrefabRemaps:
+    []
+  Name: component_650
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 4040bbde-70dc-4dfd-8423-c4f2ca3f4251
+    JUMP_1_60: !<reference> 731c1afb-aaaa-4f7e-97c8-bd20cd415c75
+- !<Animation/dd128c23-d70f-4f76-6d86-ee515e687f7f>
+  PrefabRemaps:
+    []
+  Name: component_595
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 9763025c-ec47-4a52-b571-f359588cc65c
+    JUMP_1_60: !<reference> 05c07832-1610-42d7-83fd-69c48aa26941
+- !<Animation/de6f81ff-a8b9-4895-5dba-a0e296287b5b>
+  PrefabRemaps:
+    []
+  Name: component_621
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 49b7ed44-104b-437f-80e9-90b4ffbf54ba
+    JUMP_1_60: !<reference> a80ec962-3cdc-4891-9516-9f0f760038c6
+- !<AssetImportMetadata/de7bf950-c478-e4b5-36b5-adb268594921>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> f85d5017-b52e-49cc-b777-3e008342d221
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> f85d5017-b52e-49cc-b777-3e008342d221
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Skin/e12e4697-55a9-4ab3-6c65-0bca2047ae2b>
+  PrefabRemaps:
+    []
+  Name: component_661
+  Enabled: true
+  skinBones:
+    BACK_02_JNT: !<reference> 956d6795-39a9-4eb9-44aa-61a390452538
+    BACK_JNT: !<reference> 533561bc-b3c1-4a6a-621b-0729c57a2518
+    COG_JNT: !<reference> cbfd002c-ce49-4990-4208-7fd6104861fc
+    Chest_01_JNT: !<reference> b63b4943-3a71-4d19-4e91-397b8ace4b90
+    Chest_02_JNT: !<reference> 93884ef5-7ee5-4107-7445-79e81a3dc682
+    ROOT_ALL: !<reference> 7c01408b-4b18-4653-614d-71ff7153b393
+    back_Hips_JNT: !<reference> 68ef7673-d4ca-4fa8-60a3-386b14d83fe0
+    elephant_anim_5: !<reference> d2b6ff66-54b3-4d58-43aa-85704b5fe99a
+    elephant_med: !<reference> cbfc24f5-1e6b-4868-5be8-0318d1a1c31f
+    head_JNT: !<reference> d1c8da0e-ad82-4e1b-56e3-5bd28ce39da7
+    left_back_foot_JNT: !<reference> 37e22617-fe93-40d8-4a59-7cce6439d7ff
+    left_back_knee_JNT: !<reference> 9d50e49e-7800-4b9f-7cb4-fb8c2c0cdee6
+    left_back_leg_01_JNT: !<reference> 14d2e645-f7cc-4460-4359-85bcfcccd48a
+    left_back_leg_02_JNT: !<reference> 4f748930-20b8-4a2e-5325-6989b1c59df8
+    left_back_low_leg_JNT: !<reference> f85d74aa-3ad7-4169-7b19-bd2d08d4f93e
+    left_back_toe_JNT: !<reference> 45110202-ba72-473a-5e29-00263ce40daa
+    left_ear_01_JNT: !<reference> 12aaa7cb-9f3a-4405-6ff8-003c6b1f8f6c
+    left_ear_02_JNT: !<reference> b4391c4d-383f-4eca-4a9c-23d825c6648f
+    left_ear_03_JNT: !<reference> ef1d501a-29a7-4353-7e29-2c4a62560ced
+    left_ear_04_JNT: !<reference> 1cda1303-6b6e-43f1-53f5-6c8efb436c9e
+    left_ear_05_JNT: !<reference> 39489f99-3958-4279-4da7-fa04023ed240
+    left_ear_06_JNT: !<reference> 674128be-1526-41bd-5d3d-3cf916ccb466
+    left_ear_07_JNT: !<reference> e8f51766-3521-4e1c-461b-8b72772f9a70
+    left_front_foot_JNT: !<reference> 871d0be8-1f19-4e74-7409-8452a41ae7e8
+    left_front_knee_JNT: !<reference> 087a99c2-fc25-4645-6840-333f0f22961a
+    left_front_leg_01_JNT: !<reference> c3cdba8c-fc64-43b1-42c6-4b423ab6d285
+    left_front_leg_02_JNT: !<reference> 28ea2534-3a01-4589-608c-941be8077d27
+    left_front_low_leg_JNT: !<reference> fb6aa512-56da-40ae-5684-856ab2de18b7
+    left_front_toe_JNT: !<reference> b60e53e9-c71b-435e-55e2-ee93ef762f48
+    neck_JNT: !<reference> 061a582d-8d03-4508-65d5-e4a183f3d60e
+    right_back_foot_JNT: !<reference> 4b10c71a-bc91-4cbc-6cf0-5ef78b161f10
+    right_back_knee_JNT: !<reference> 9f74d1fb-d2fa-4d5a-4fa6-fc2b2d19bdf5
+    right_back_leg_01_JNT: !<reference> 034d006d-9d7f-4ba3-6197-550bc8033b5c
+    right_back_leg_02_JNT: !<reference> 5d1c4905-fcd2-4d6a-68a1-5c7fb9513eae
+    right_back_low_leg_JNT: !<reference> ee54cacf-e05c-42a3-4099-595b3500171a
+    right_back_toe_JNT: !<reference> 8840d944-a3da-4aee-712f-5d118cf3aa8f
+    right_ear_01_JNT: !<reference> 5f4c783f-70de-4c67-6f53-66b25f09a49d
+    right_ear_02_JNT: !<reference> 637adb12-7c47-4ba5-5d2d-1207c63eb36a
+    right_ear_03_JNT: !<reference> d3b03452-1f29-44f7-6344-473cf3a366d4
+    right_ear_04_JNT: !<reference> 16a1d814-a65a-42c3-6f64-4cf58eb04d2b
+    right_ear_05_JNT: !<reference> f5acd99b-025b-4a4d-7043-e5376f6e03cd
+    right_ear_06_JNT: !<reference> 19ed7a0d-d671-41ba-4055-8421f8247c3d
+    right_ear_07_JNT: !<reference> 97047b82-eca3-4913-6905-fec1b2a2ed49
+    right_front_foot_JNT: !<reference> aaa0f639-5c88-452a-69d5-bb551a6e8970
+    right_front_knee_JNT: !<reference> 7da12afa-1cee-439c-7c4a-d8e4a489039d
+    right_front_leg_01_JNT: !<reference> 3027f9b8-46a7-4b93-46fb-4f2aa637467f
+    right_front_leg_02_JNT: !<reference> 161c93b4-76ca-438f-4f35-5fdb36529750
+    right_front_low_leg_JNT: !<reference> 5a4c72d4-8dce-487d-6837-688aa9836a10
+    right_front_toe_JNT: !<reference> 0925e3be-cd3f-485e-6a70-e2d215bb7980
+    tail_01_JNT: !<reference> 0aa700bc-866d-4436-41ee-96b69415c6a7
+    tail_02_JNT: !<reference> b5c36260-acb2-4e93-5e4d-6e158cebbd62
+    tail_03_JNT: !<reference> ffffa22c-6d0a-4e7a-618a-e3772e603c59
+    tail_04_JNT: !<reference> fc61d00d-1472-4722-53b4-b13708bce2ae
+    tail_05_JNT: !<reference> eea920a7-d7c1-455f-64db-f360cb0d3df0
+    tail_06_JNT: !<reference> d3d30b0a-c4bd-44d4-6eb5-cd715a3bc2be
+    tail_07_JNT: !<reference> ea780ad8-1213-4455-75ac-da96e0e1d4f4
+    tail_08_JNT: !<reference> d4180ef5-64b9-4453-563a-ab4c871bfa3c
+    tail_09_JNT: !<reference> 521c51f7-ac48-43b0-51e3-21028af28369
+    trunk_01_JNT: !<reference> 7196293e-5f42-4c90-552d-b9ed8a2f464c
+    trunk_02_JNT: !<reference> 3321313e-e980-4d9e-4784-31eb3e3de7bc
+    trunk_03_JNT: !<reference> f1a8ba13-f34b-4792-6095-0e1b0435cb53
+    trunk_04_JNT: !<reference> cb7c3758-c7c8-4e64-5f8d-6adf3f30fc6f
+    trunk_05_JNT: !<reference> c2aa337d-5416-4a01-7923-b4e7b7506cf5
+    trunk_06_JNT: !<reference> d1bfc9b9-7256-428d-6ed2-20f821514185
+    trunk_07_JNT: !<reference> ad301294-e66f-4e8c-6ede-de62e797c7f8
+    trunk_08_JNT: !<reference> abb80ceb-184c-4ead-5902-0c7c37426b95
+    trunk_09_JNT: !<reference> 53bee416-be67-4a68-4a42-6c83de064022
+    trunk_10_JNT: !<reference> 1ba6d25a-2a40-4379-4742-bc19e9184c26
+    trunk_11_JNT: !<reference> 9bf09080-73cb-43d8-43f9-b52f8da012bc
+    trunk_12_JNT: !<reference> 993b7f4e-ed30-464b-6a30-aae8fa9888c7
+    trunk_14_JNT: !<reference> cbbcdb4b-c82a-46fb-7999-dd04ca30cc7d
+- !<AssetImportMetadata/e25e6a01-3644-135c-3688-ed980665ddc6>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 3f6b95d2-53bb-42b1-a859-345121837b87
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 3f6b95d2-53bb-42b1-a859-345121837b87
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/e3cb98de-74e8-da59-8919-de844edd4d20>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 111bf80c-8dfd-4a96-9ca0-be8d58c4d479
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 111bf80c-8dfd-4a96-9ca0-be8d58c4d479
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/e3df7fe4-fcc3-453b-41b1-6207eb191598>
+  PrefabRemaps:
+    []
+  Name: component_628
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 4aa609e5-f246-49de-865a-f267016a717f
+    JUMP_1_60: !<reference> 61cdd134-8e31-4a82-adb3-dbcbfb4b1c28
+- !<SceneObject/e8f51766-3521-4e1c-461b-8b72772f9a70>
+  PrefabRemaps:
+    []
+  Name: left_ear_07_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 13.861934, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: -0.000000, z: -20.224857}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    []
+  Components:
+    - !<own> 77f63dcc-7c7d-426d-49fc-705c243a4ebb
+- !<AssetImportMetadata/e935a44b-c4ee-69ed-6473-c3dde714af3d>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 71d4e028-ff49-4c40-ab07-2c2cbf69c1c3
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 71d4e028-ff49-4c40-ab07-2c2cbf69c1c3
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/ea05e5ff-333e-bd93-c347-7e4efc778d05>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> c406f115-25af-4098-8af7-320572142df0
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> c406f115-25af-4098-8af7-320572142df0
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/ea780ad8-1213-4455-75ac-da96e0e1d4f4>
+  PrefabRemaps:
+    []
+  Name: tail_07_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 7.843855, y: 0.000000, z: 0.000000}
+    Rotation: {x: 2.247480, y: -5.199473, z: -4.706566}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d4180ef5-64b9-4453-563a-ab4c871bfa3c
+  Components:
+    - !<own> 32eab901-8490-4fc7-452d-afae92f3effd
+- !<Animation/ec55796a-9335-4307-5123-8346dcf20714>
+  PrefabRemaps:
+    []
+  Name: component_645
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> b99796c0-64e1-45e7-87b5-205f989e3dd0
+    JUMP_1_60: !<reference> 76023e04-aa43-4579-8587-ff70786fe9a0
+- !<AssetImportMetadata/ed9565c3-05e0-4448-bc59-6cc6802803f4>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> e82fb476-6ec8-4741-acc7-7c424a463581
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> e82fb476-6ec8-4741-acc7-7c424a463581
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/edb208ab-9b9d-f224-fd68-605ef346a723>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 459e7cc9-b6bd-407d-b1f6-377715b6f81a
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 459e7cc9-b6bd-407d-b1f6-377715b6f81a
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/edc31f96-0619-4c90-676e-bfd045c3379f>
+  PrefabRemaps:
+    []
+  Name: component_613
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 3e217265-51d1-4f86-9d93-88f94c55485d
+    JUMP_1_60: !<reference> df15be5b-d95a-4848-856a-2aa0411651b9
+- !<SceneObject/ee54cacf-e05c-42a3-4099-595b3500171a>
+  PrefabRemaps:
+    []
+  Name: right_back_low_leg_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 7.820586, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> 4b10c71a-bc91-4cbc-6cf0-5ef78b161f10
+  Components:
+    - !<own> a02574bc-b4a3-4f7c-55fe-38bcb701ff66
+- !<SceneObject/eea920a7-d7c1-455f-64db-f360cb0d3df0>
+  PrefabRemaps:
+    []
+  Name: tail_05_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 7.849258, y: 0.000000, z: 0.000000}
+    Rotation: {x: 2.495069, y: -8.988400, z: -5.865277}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d3d30b0a-c4bd-44d4-6eb5-cd715a3bc2be
+  Components:
+    - !<own> 8e6568fc-86fd-4838-4fe0-5fd3702f1bc3
+- !<SceneObject/ef1d501a-29a7-4353-7e29-2c4a62560ced>
+  PrefabRemaps:
+    []
+  Name: left_ear_03_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 19.513878, y: 0.000000, z: 0.000000}
+    Rotation: {x: -0.323491, y: -7.608173, z: 0.322449}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> 1cda1303-6b6e-43f1-53f5-6c8efb436c9e
+  Components:
+    - !<own> f3189018-d356-4412-637a-edabbd7d35ad
+- !<Animation/ef2b2e7a-91aa-436c-52cf-f8ffdea6c101>
+  PrefabRemaps:
+    []
+  Name: component_646
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> f5ff75be-8dd0-43dd-a3a1-281590dd33e9
+    JUMP_1_60: !<reference> b97c4b7b-4f88-4455-a7a6-18822c5253c0
+- !<SceneObject/f1a8ba13-f34b-4792-6095-0e1b0435cb53>
+  PrefabRemaps:
+    []
+  Name: trunk_03_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 13.373716, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.462201, y: 8.210079, z: 11.447650}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> cb7c3758-c7c8-4e64-5f8d-6adf3f30fc6f
+  Components:
+    - !<own> 058d2b0c-3724-4b70-7854-68b436d00ace
+- !<Animation/f3189018-d356-4412-637a-edabbd7d35ad>
+  PrefabRemaps:
+    []
+  Name: component_615
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 93442610-a5ff-4636-95c8-df1caeb7e550
+    JUMP_1_60: !<reference> 16cef454-5503-4b68-8ec9-2ea1519bb422
+- !<Animation/f3f657a5-6ada-44df-7473-2c52117494d1>
+  PrefabRemaps:
+    []
+  Name: component_609
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> ce9bc095-e595-4eb0-8760-7ac60b4f22c2
+    JUMP_1_60: !<reference> 152b5370-1292-4532-8796-2252bc794004
+- !<Animation/f4ae98dd-247b-4204-413e-754a439c3cc5>
+  PrefabRemaps:
+    []
+  Name: component_637
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> a63d84df-b79e-4c8b-87f3-7f3c02d27148
+    JUMP_1_60: !<reference> e3b4548c-e955-47b6-bb17-d152424c9e01
+- !<AssetImportMetadata/f586aa32-4000-42eb-2d53-e1bfd0523f6b>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 4ed35c2f-0d60-490e-942e-6378c11e431e
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 4ed35c2f-0d60-490e-942e-6378c11e431e
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/f5acd99b-025b-4a4d-7043-e5376f6e03cd>
+  PrefabRemaps:
+    []
+  Name: right_ear_05_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -25.681505, y: 0.000064, z: -0.000083}
+    Rotation: {x: -7.943164, y: -17.075834, z: 4.156206}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> 19ed7a0d-d671-41ba-4055-8421f8247c3d
+  Components:
+    - !<own> 346fbd1b-79b0-4a41-563e-8a07fdbcebc2
+- !<AssetImportMetadata/f7ea76d1-df8a-3220-201f-b6c896902827>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> cf7beeb1-5279-41d1-8e74-5178fedda384
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> cf7beeb1-5279-41d1-8e74-5178fedda384
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Animation/f85134af-9f04-44d9-5a7b-610940ba7440>
+  PrefabRemaps:
+    []
+  Name: component_630
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 004f41f4-835d-4e85-83d8-e69afa2516c8
+    JUMP_1_60: !<reference> 8e55f44c-88a3-428d-81d0-090678f2fd68
+- !<SceneObject/f85d74aa-3ad7-4169-7b19-bd2d08d4f93e>
+  PrefabRemaps:
+    []
+  Name: left_back_low_leg_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 11.427226, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> 37e22617-fe93-40d8-4a59-7cce6439d7ff
+  Components:
+    - !<own> 4e7bf974-4f5a-420e-5e29-dfdf7146a54a
+- !<AssetImportMetadata/f874f376-b5fa-1cec-f9d6-a3dea1f74412>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> dfed4ecb-9d04-4585-a6a3-ddf43c860b9b
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> dfed4ecb-9d04-4585-a6a3-ddf43c860b9b
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/f8f23528-cb30-f8a0-967d-fbf5c73a99e9>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 3e217265-51d1-4f86-9d93-88f94c55485d
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 3e217265-51d1-4f86-9d93-88f94c55485d
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/f9794b82-0a40-a988-e29f-93b18202ab0d>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> 9763025c-ec47-4a52-b571-f359588cc65c
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> 9763025c-ec47-4a52-b571-f359588cc65c
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/fac7bc6c-27bb-4aec-7031-041e4eee6f4c>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> f3266caa-d63a-45d4-852d-818bf07c3025
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> f3266caa-d63a-45d4-852d-818bf07c3025
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/fb6aa512-56da-40ae-5684-856ab2de18b7>
+  PrefabRemaps:
+    []
+  Name: left_front_low_leg_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 14.143336, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: true
+  Children:
+    - !<own> 871d0be8-1f19-4e74-7409-8452a41ae7e8
+  Components:
+    - !<own> f85134af-9f04-44d9-5a7b-610940ba7440
+- !<SceneObject/fc61d00d-1472-4722-53b4-b13708bce2ae>
+  PrefabRemaps:
+    []
+  Name: tail_04_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 7.843079, y: 0.000000, z: 0.000000}
+    Rotation: {x: 2.339221, y: -9.231154, z: -3.783549}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> eea920a7-d7c1-455f-64db-f360cb0d3df0
+  Components:
+    - !<own> 44ecc4dc-cb9a-447e-4b04-5197d752fd27
+- !<Animation/feb55231-4556-499e-633f-9b28df4685a7>
+  PrefabRemaps:
+    []
+  Name: component_604
+  Enabled: true
+  AnimationLayers:
+    IDLE_1_29: !<reference> 9c8f17c9-dfb7-4bd9-a52c-b86edf648010
+    JUMP_1_60: !<reference> a0a08ea1-66a2-4d3c-9f03-08f344cb738b
+- !<SceneObject/ffffa22c-6d0a-4e7a-618a-e3772e603c59>
+  PrefabRemaps:
+    []
+  Name: tail_03_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 7.830594, y: 0.000000, z: 0.000000}
+    Rotation: {x: 2.449342, y: -14.752685, z: -3.210142}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> fc61d00d-1472-4722-53b4-b13708bce2ae
+  Components:
+    - !<own> aa18c12d-7509-4107-5f8b-b42c3fd3f28f

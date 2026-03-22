@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    07a79b3e-557d-40de-9bb2-eb8e5a055fbb: ded01a54-39c6-4544-b899-e310998e3484/2f75418a508e8fbea56a6f7eba4aa42f/Data/M_Metal1_albedo.jpg
+  Assets:
+    - !<FileTexture/07a79b3e-557d-40de-9bb2-eb8e5a055fbb>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 2048
+        Height: 2048
+  SourceHash: 2f75418a508e8fbea56a6f7eba4aa42f
+  FileHash: 0d360da2a80670a9ca5854c1dec22d69
+  NativePackageItems:
+    []

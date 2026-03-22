@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    1137bc56-64f6-46af-80db-19fba21c034a: 3d9ba9ab-afa9-4af9-a3b0-facd123feab3/15948df7864cd9aa3e1e6de626060b4e/Data/M_Pantalla2_metallic.jpg
+  Assets:
+    - !<FileTexture/1137bc56-64f6-46af-80db-19fba21c034a>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 2048
+        Height: 2048
+  SourceHash: 15948df7864cd9aa3e1e6de626060b4e
+  FileHash: 28c77975993bc2085c12cdbc1fa2a252
+  NativePackageItems:
+    []

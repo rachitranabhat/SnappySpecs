@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    d56153d8-8ef4-4443-8e5c-ffda05e3e379: 3d260f83-6d06-4a06-abfa-15e9feb3112c/52041763f469fc7b839201f2a7e28c27/Data/M_Pantalla2_roughness.jpg
+  Assets:
+    - !<FileTexture/d56153d8-8ef4-4443-8e5c-ffda05e3e379>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 2048
+        Height: 2048
+  SourceHash: 52041763f469fc7b839201f2a7e28c27
+  FileHash: ecfbde08d91c9be4281685422171641b
+  NativePackageItems:
+    []

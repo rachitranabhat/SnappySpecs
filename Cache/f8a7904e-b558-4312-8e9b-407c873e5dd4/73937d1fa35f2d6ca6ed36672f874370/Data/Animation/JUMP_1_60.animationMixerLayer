@@ -1,0 +1,17 @@
+- !<AnimationMixerLayer/320e4a3f-1ec0-4aa5-8c45-74ea1165690d>
+  PackagePath: ""
+  Layer: JUMP_1_60
+  Name: JUMP_1_60
+  Weight: 0.000000
+  SpeedRatio: 1.000000
+  From: 0.000000
+  To: 2.033333
+  Offset: 0.000000
+  FPS: 30.000000
+  NumCycles: -1
+  Reversed: false
+  Disabled: false
+  PostInfinity: Cycle
+  BlendMode: Default
+  ScaleMode: Multiply
+  RangeType: TimeInSeconds

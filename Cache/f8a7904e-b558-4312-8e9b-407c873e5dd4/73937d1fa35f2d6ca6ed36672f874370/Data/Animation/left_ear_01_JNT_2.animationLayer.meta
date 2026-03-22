@@ -1,0 +1,16 @@
+- !<AssetImportMetadata/7420108a-4ef8-4ce1-9a59-edf7d1ac682d>
+  ImportedAssetIds:
+    AnimationLayer: !<reference> df15be5b-d95a-4848-856a-2aa0411651b9
+  ImporterName: AnimationLayerImporter
+  PrimaryAsset: !<reference> df15be5b-d95a-4848-856a-2aa0411651b9
+  PackageType: NotAPackage
+  PackagePolicy: CannotBeUnpacked
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000

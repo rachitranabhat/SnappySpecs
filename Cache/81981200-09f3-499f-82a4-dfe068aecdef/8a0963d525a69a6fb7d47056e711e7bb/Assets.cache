@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    8c37061b-a93e-4fdc-8a4d-6433b654437e: 81981200-09f3-499f-82a4-dfe068aecdef/8a0963d525a69a6fb7d47056e711e7bb/Data/Untitled design (1).png
+  Assets:
+    - !<FileTexture/8c37061b-a93e-4fdc-8a4d-6433b654437e>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 473
+        Height: 497
+  SourceHash: 8a0963d525a69a6fb7d47056e711e7bb
+  FileHash: d1c9d952ea8669e4025d539d69b40d2b
+  NativePackageItems:
+    []

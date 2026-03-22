@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    c4519796-060c-443d-a556-a0bbb6b998e1: 63908703-3d33-4bde-8c91-29c6e9f655ab/df4198daa2d427e47e96d4efaf8f124c/Data/M_Metal1_AO.jpg
+  Assets:
+    - !<FileTexture/c4519796-060c-443d-a556-a0bbb6b998e1>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 2048
+        Height: 2048
+  SourceHash: df4198daa2d427e47e96d4efaf8f124c
+  FileHash: 5b04796ae25e7408f6ea0cedd7573a90
+  NativePackageItems:
+    []

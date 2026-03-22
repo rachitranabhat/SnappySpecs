@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    ddfdc267-728f-49dc-a2c6-ef715b0f1f51: af646e09-414a-4839-acdd-efa304c6a175/b40e5ecce5eaf8f172e01a5d60fbdabf/Data/M_Metal1_metallic.jpg
+  Assets:
+    - !<FileTexture/ddfdc267-728f-49dc-a2c6-ef715b0f1f51>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1
+        Height: 1
+  SourceHash: b40e5ecce5eaf8f172e01a5d60fbdabf
+  FileHash: 304ac5d6db8d7d97f41cf3c673973c3b
+  NativePackageItems:
+    []

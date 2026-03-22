@@ -1,0 +1,35 @@
+- !<NativePackageDescriptor/b6ee3e74-dd1d-40d8-9bf8-75d5cb65ca9e>
+  PackagePath: ""
+  StudioVersion:
+    major: 5
+    minor: 15
+    patch: 4
+    build: 26022322
+    type: Unset
+    buildFlavor: ""
+    timestamp: 0
+    commit: ""
+  Description: "Elephant The Elephant 3D model from the Interactive Tap template. This model include two animation's layer such as: • Idle • Tap To Jump Click here to learn on Place Your Object in World Click here to learn more about Interactive Tap Template"
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  VersionMajor: 1
+  VersionMinor: 0
+  VersionPatch: 0
+  UpdateCheckpoint: 76
+  ExportUid: 8bbee95a-4586-4f20-b2a7-068501ec6216
+  ComponentUid: add28da1-d414-4097-be02-cbd8855cc83f
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  Instantiable: !<reference> 00000000-0000-0000-0000-000000000000
+  AssetLibraryDependencyStructure: !<AssetLibraryDependencyStructure>
+    Name: ""
+    AssetId: ""
+    Hash: ""
+    Version:
+      major: 0
+      minor: 0
+      patch: 0
+      build: 0
+  PackagePolicy: CanBeUnpackedTransparent
+  coreVersion: 330
+  clientVersion: 13.6000004

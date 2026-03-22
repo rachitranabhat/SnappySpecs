@@ -1,0 +1,58 @@
+- !<AssetImportMetadata/a1c4b0fc-0215-48bb-a8a3-3e3264c6d079>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 0403721d-c2f4-49f9-94df-92421ce9be4e
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 0403721d-c2f4-49f9-94df-92421ce9be4e
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 7493feb0-88d6-4f44-8dc4-f1ddd6c244be
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/7493feb0-88d6-4f44-8dc4-f1ddd6c244be>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 9b9a871f-c3af-41da-8901-8742a2cb3e2c
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    audioOutput: false
+    backendUrl: false
+    badgeObject: false
+    badgeScale: false
+    internetModule: false
+    kittyObject: false
+    scanText: false
+    statusText: false
+    ttsAsset: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - internetModule: !<reference.InternetModule> 00000000-0000-0000-0000-000000000000
+      backendUrl: "https://nonextrusive-georgetta-tentatively.ngrok-free.dev/voice-to-gpt"
+      kittyObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      badgeObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      badgeScale: !<float> 1.000000
+      scanText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      statusText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      audioOutput: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
+      ttsAsset: !<reference.TextToSpeechModule> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}

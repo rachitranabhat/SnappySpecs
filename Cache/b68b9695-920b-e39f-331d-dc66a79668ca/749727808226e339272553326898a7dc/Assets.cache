@@ -1,0 +1,17 @@
+- !<AssetCache>
+  AssetFiles:
+    d66a94d6-0925-4c3d-b328-c0c7bbfe6040: b68b9695-920b-e39f-331d-dc66a79668ca/749727808226e339272553326898a7dc/Data/elephant_med.mesh
+  Assets:
+    - !<FileMesh/d66a94d6-0925-4c3d-b328-c0c7bbfe6040>
+      PackagePath: ""
+      Info: !<MeshInfo>
+        Triangles: 8880
+        Vertices: 5873
+        Blendshapes:
+          []
+        Joints: 66
+        AabbSize: {x: 438.819122, y: 362.642029, z: 427.457764}
+  SourceHash: 749727808226e339272553326898a7dc
+  FileHash: 061a8f30b56af654e5e41a1bdfe0abd9
+  NativePackageItems:
+    []

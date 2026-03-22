@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    c12f76a2-6aa1-4369-8c25-44e9140f1a28: 870c57cd-8988-4474-a21c-0e124a50870b/7de0c8f318ebfde1a436e18e4e756a0a/Data/M_Pantalla2_normal.png
+  Assets:
+    - !<FileTexture/c12f76a2-6aa1-4369-8c25-44e9140f1a28>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1
+        Height: 1
+  SourceHash: 7de0c8f318ebfde1a436e18e4e756a0a
+  FileHash: 724b6121ad70898b828487df7c3e1f32
+  NativePackageItems:
+    []

@@ -1,0 +1,483 @@
+- !<AssetImportMetadata/b57b0b44-dc2f-4226-b06d-b9ec12ecfebc>
+  ImportedAssetIds:
+    .hidden/M_Metal1: !<reference> 47b68969-a0b5-457a-808d-82a2c18aeebf
+    .hidden/white: !<reference> 97911bb2-ffdf-4711-a59e-2cfb9e0c1d41
+    20d0fe050fe8a3cf: !<reference> ebc2b527-fa94-4714-b187-9cff6d1bacbb
+    32b0132be892fd1d: !<reference> 914688cc-beb5-4c44-b7d1-7ab92415ebed
+    364dbfe1d9853524: !<reference> 0d1bf8de-ce63-4759-bb1b-00efdfd735cf
+    554041d2c1beeefe: !<reference> 7cd1d9cb-03d1-4182-9417-8c7ce1b04995
+    63addd920996f103: !<reference> 79a539ac-38c3-4a6a-a3c8-aa67b7f67fa2
+    6bfe1351fb4514ae: !<reference> baf2b772-6a3e-45f4-b439-58e577f09d13
+    6cc216f7a23d54b7: !<reference> 2ddd4451-2be1-41d5-93f3-fc1a7eae2f1b
+    6f171555428fe230: !<reference> 8e272c45-fa31-43bd-9208-c431e3251e92
+    73042b2228d69fb7: !<reference> 33dcf421-cff7-45ec-b9b6-d0888a83c7a4
+    75f93c7716252378: !<reference> 535fe26e-fded-48a7-81c1-786d527818e5
+    7a0dd5cd69df73fa: !<reference> 85138a12-c9f7-44d6-bd27-d2d28cfe9e58
+    7fe1c731c8e2efb1: !<reference> 9bede573-6c1b-40c8-a8a6-06b464a42af6
+    870d09db81f27c9b: !<reference> 23ed09b6-b267-496c-a266-04ce86da58f1
+    Animations/BaseLayer: !<reference> 2e13a6b1-53aa-4c65-87e6-b3f77ae61d64
+    Materials/M_Metal1: !<reference> 925c516a-549d-462e-baec-fc25d71ff88e
+    Materials/M_Metal1|M_Metal1|GraphPassInfo: !<reference> 979f2e4c-5bbe-4039-a9f2-70828fbc1f5f
+    Materials/M_Pantalla1: !<reference> f2531bd6-c8bf-4333-b5a4-d10b8da15b75
+    Materials/M_Pantalla1|M_Pantalla1|GraphPassInfo: !<reference> 33bb695d-126f-4810-9fb4-fa34aa19d453
+    Materials/M_Pantalla2: !<reference> 6cc0e25b-c2af-4175-94ab-173826044f5e
+    Materials/M_Pantalla2|M_Pantalla2|GraphPassInfo: !<reference> 4118123f-b2f4-423e-bb8d-dfadb1d17805
+    Materials/M_Rueda: !<reference> 7b245249-af38-455d-a2c4-c5ef623a2d05
+    Materials/M_Rueda|M_Rueda|GraphPassInfo: !<reference> 11525f05-66d4-4484-b301-35c95d53a694
+    Materials/M_Suelo: !<reference> 97e89334-d588-4e1c-969a-31654ffaf04b
+    Materials/M_Suelo|M_Suelo|GraphPassInfo: !<reference> 3acfe816-6e08-47ee-8b95-5a848759e5d1
+    Meshes/Cylinder001: !<reference> b9751288-342d-424a-a079-cf46ca426f10
+    Meshes/Robo: !<reference> 83bbab29-f439-406c-9d44-d90804561179
+    Meshes/Robo1: !<reference> 3d123f4f-7416-40ce-82c1-6f0e2f8cc879
+    Meshes/Robo2: !<reference> 1e89b408-66bb-4a04-b964-f0e331c2bc7b
+    Meshes/Robo3: !<reference> b9d94d6c-663c-4d70-80e4-a84ea9752d67
+    Scene: !<reference> 7caeb924-fdd7-461c-8c14-5e58201499f1
+    a17904126a2cba46: !<reference> 8cd709fb-db52-475c-a445-b6b7dcee11be
+    aaa135832f444270: !<reference> c531d1a1-d118-4bbd-a356-2bb15b7564c8
+    b2f396f7f7eee274: !<reference> ace9bf30-897f-4a16-b452-aaf7d57d42c0
+    c4dc6131c0d4ecc1: !<reference> 54d63711-5913-4f86-ad95-1c5f39bb7d4c
+    d2e87b4d31a74756: !<reference> c0fd6cd3-2145-40ca-a06d-a818e254f0ca
+    e1ddde9b3070fbc6: !<reference> ab32ae61-cc25-4bf8-ad7c-c31983e9c48e
+    e53c05c6b799455d: !<reference> 7570ff39-6ed4-491a-9aad-34b7dffd9a8d
+    ecfe070cf6667762: !<reference> 56f35e2b-8507-4931-8820-b0d61fd11559
+    eec804a00cf0267f: !<reference> 9809be70-40a0-4c60-90d4-5258f98d23c0
+    f361d9f8c778b821: !<reference> a619dcef-5824-4e31-a789-14039a6706a4
+  ImporterName: FbxImporter
+  PrimaryAsset: !<reference> 7caeb924-fdd7-461c-8c14-5e58201499f1
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 847b43dc-cd11-4090-bbab-cac67ed73065
+  DependentFiles:
+    []
+  ImporterSettings: !<FbxImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBased
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangentsAndBinormals: true
+    RegenerateTangentsAndBinormals: false
+    RegenerateNormalsForSkinnedMeshes: true
+    ImportBlendShapeAnimation: true
+    ImportVertexAnimation: true
+    GeneratePivots: true
+    TriangulateNURBS: true
+    UseLegacyFbxLoader: false
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<SingleCompressionSettings>
+        CompressorName: None
+        CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+      Performance Compression: !<SingleCompressionSettings>
+        CompressorName: Performance
+        CompressionSettings: !<TextureCompressionMipmapSettings>
+          Level: Medium
+          Mipmap: false
+    ExtensionMappings:
+      mesh: None Compression
+      jpg: Performance Compression
+    Overrides:
+      {}
+- !<SceneObject/0d1bf8de-ce63-4759-44e4-ff102028ca30>
+  PrefabRemaps:
+    []
+  Name: Cylinder001
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.120627, y: 0.000000, z: -0.603136}
+    Rotation: {x: -90.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> a619dcef-5824-4e31-5876-ebfc6598f95b
+- !<SceneObject/23ed09b6-b267-496c-5d99-fb317925a70e>
+  PrefabRemaps:
+    []
+  Name: Bip001
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 7.265521, z: 0.000000}
+    Rotation: {x: -0.000784, y: -85.000000, z: -89.999222}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> baf2b772-6a3e-45f4-4bc6-a71a880f62ec
+    - !<own> 7570ff39-6ed4-491a-6552-cb4820026572
+    - !<own> 33dcf421-cff7-45ec-4649-2f77757c385b
+  Components:
+    []
+- !<RenderMeshVisual/2ddd4451-2be1-41d5-6c0c-03e58151d0e4>
+  PrefabRemaps:
+    []
+  Name: component_6
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 7b245249-af38-455d-a2c4-c5ef623a2d05
+  Mesh: !<reference> b9d94d6c-663c-4d70-80e4-a84ea9752d67
+  Skin: !<reference> 54d63711-5913-4f86-526a-e3a0c64482b3
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/33dcf421-cff7-45ec-4649-2f77757c385b>
+  PrefabRemaps:
+    []
+  Name: Bone021
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -19.967501, y: -2.195277, z: -0.730654}
+    Rotation: {x: 23.502466, y: -79.700142, z: -40.591507}
+    Scale: {x: 0.554623, y: 0.554623, z: 0.554623}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9bede573-6c1b-40c8-5759-f94b9b5bd509
+  Components:
+    []
+- !<RenderMeshVisual/535fe26e-fded-48a7-7e3e-8792ad87e71a>
+  PrefabRemaps:
+    []
+  Name: component_2
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> f2531bd6-c8bf-4333-b5a4-d10b8da15b75
+  Mesh: !<reference> 3d123f4f-7416-40ce-82c1-6f0e2f8cc879
+  Skin: !<reference> 54d63711-5913-4f86-526a-e3a0c64482b3
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<Skin/54d63711-5913-4f86-526a-e3a0c64482b3>
+  PrefabRemaps:
+    []
+  Name: component_9
+  Enabled: true
+  skinBones:
+    Bip001: !<reference> 23ed09b6-b267-496c-5d99-fb317925a70e
+    Bip001 Pelvis: !<reference> baf2b772-6a3e-45f4-4bc6-a71a880f62ec
+    Bip001 Spine: !<reference> 8cd709fb-db52-475c-5bba-49482311ee41
+    Bip001 Spine1: !<reference> 79a539ac-38c3-4a6a-5c37-55984809805d
+    Bip001 Spine2: !<reference> c531d1a1-d118-4bbd-5ca9-d44ea48a9b37
+    Bone017: !<reference> 56f35e2b-8507-4931-77df-4f29e02eeaa6
+    Bone018: !<reference> 9809be70-40a0-4c60-6f2b-ada70672dc3f
+    Bone019: !<reference> 914688cc-beb5-4c44-482e-8546dbea1412
+    Bone020: !<reference> ace9bf30-897f-4a16-4bad-55082a82bd3f
+    Bone021: !<reference> 33dcf421-cff7-45ec-4649-2f77757c385b
+    Bone022: !<reference> 9bede573-6c1b-40c8-5759-f94b9b5bd509
+    Bone023: !<reference> 7cd1d9cb-03d1-4182-6be8-73831e4fb66a
+    Cylinder001: !<reference> 0d1bf8de-ce63-4759-44e4-ff102028ca30
+    Dummy001: !<reference> 7570ff39-6ed4-491a-6552-cb4820026572
+    Robo: !<reference> ebc2b527-fa94-4714-4e78-630092e45344
+    roboKawaii_last: !<reference> 85138a12-c9f7-44d6-42d8-2d2d730161a7
+- !<SceneObject/56f35e2b-8507-4931-77df-4f29e02eeaa6>
+  PrefabRemaps:
+    []
+  Name: Bone017
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.669373, y: 8.239897, z: -4.410347}
+    Rotation: {x: -180.000000, y: -0.000109, z: 110.066895}
+    Scale: {x: 0.500870, y: 0.500870, z: 0.500870}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9809be70-40a0-4c60-6f2b-ada70672dc3f
+  Components:
+    []
+- !<SceneObject/7570ff39-6ed4-491a-6552-cb4820026572>
+  PrefabRemaps:
+    []
+  Name: Dummy001
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.008007, y: 0.489258, z: 2.734690}
+    Rotation: {x: 90.000076, y: -59.999989, z: -0.000085}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/79a539ac-38c3-4a6a-5c37-55984809805d>
+  PrefabRemaps:
+    []
+  Name: Bip001 Spine1
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 13.799120, y: -0.016922, z: 0.000006}
+    Rotation: {x: -0.000065, y: -0.000013, z: -0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> c531d1a1-d118-4bbd-5ca9-d44ea48a9b37
+  Components:
+    []
+- !<SceneObject/7cd1d9cb-03d1-4182-6be8-73831e4fb66a>
+  PrefabRemaps:
+    []
+  Name: Bone023
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 6.820409, y: -0.000006, z: -0.000008}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<ObjectPrefabAssetData/847b43dc-cd11-4090-bbab-cac67ed73065>
+  Prototype: !<ObjectOwner/74b8bc2c-8bed-46b3-bc54-b76136bab875>
+    PackagePath: ""
+    objects:
+      - !<own> 85138a12-c9f7-44d6-42d8-2d2d730161a7
+- !<SceneObject/85138a12-c9f7-44d6-42d8-2d2d730161a7>
+  PrefabRemaps:
+    []
+  Name: roboKawaii_last
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> ebc2b527-fa94-4714-4e78-630092e45344
+    - !<own> 23ed09b6-b267-496c-5d99-fb317925a70e
+    - !<own> 0d1bf8de-ce63-4759-44e4-ff102028ca30
+  Components:
+    - !<own> 54d63711-5913-4f86-526a-e3a0c64482b3
+    - !<own> ab32ae61-cc25-4bf8-5283-3ce67c163b71
+- !<SceneObject/8cd709fb-db52-475c-5bba-49482311ee41>
+  PrefabRemaps:
+    []
+  Name: Bip001 Spine
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 4.262702, y: -0.010936, z: 0.000006}
+    Rotation: {x: -0.000244, y: -0.000079, z: -4.954377}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 79a539ac-38c3-4a6a-5c37-55984809805d
+    - !<own> 914688cc-beb5-4c44-482e-8546dbea1412
+    - !<own> 56f35e2b-8507-4931-77df-4f29e02eeaa6
+  Components:
+    []
+- !<RenderMeshVisual/8e272c45-fa31-43bd-6df7-3bce1cdae16d>
+  PrefabRemaps:
+    []
+  Name: component_0
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 925c516a-549d-462e-baec-fc25d71ff88e
+  Mesh: !<reference> 83bbab29-f439-406c-9d44-d90804561179
+  Skin: !<reference> 54d63711-5913-4f86-526a-e3a0c64482b3
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/914688cc-beb5-4c44-482e-8546dbea1412>
+  PrefabRemaps:
+    []
+  Name: Bone019
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.669373, y: 8.239889, z: 5.388882}
+    Rotation: {x: 0.000220, y: -0.000154, z: 0.000000}
+    Scale: {x: 0.500870, y: 0.500870, z: 0.500870}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> ace9bf30-897f-4a16-4bad-55082a82bd3f
+  Components:
+    []
+- !<SceneObject/9809be70-40a0-4c60-6f2b-ada70672dc3f>
+  PrefabRemaps:
+    []
+  Name: Bone018
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 4.560363, y: -0.000001, z: -0.000001}
+    Rotation: {x: -5.264300, y: 14.065791, z: -25.649914}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/9bede573-6c1b-40c8-5759-f94b9b5bd509>
+  PrefabRemaps:
+    []
+  Name: Bone022
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 8.689903, y: -0.000030, z: 0.000000}
+    Rotation: {x: -6.207560, y: 0.000030, z: -0.000146}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 7cd1d9cb-03d1-4182-6be8-73831e4fb66a
+  Components:
+    []
+- !<RenderMeshVisual/a619dcef-5824-4e31-5876-ebfc6598f95b>
+  PrefabRemaps:
+    []
+  Name: component_8
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 97e89334-d588-4e1c-969a-31654ffaf04b
+  Mesh: !<reference> b9751288-342d-424a-a079-cf46ca426f10
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<AnimationPlayer/ab32ae61-cc25-4bf8-5283-3ce67c163b71>
+  PrefabRemaps:
+    []
+  Name: component_10
+  Enabled: true
+  Autoplay: true
+  ClipRangeType: Frames
+  AnimationClips:
+    - !<AnimationClip>
+      AnimationAsset: !<reference> 2e13a6b1-53aa-4c65-87e6-b3f77ae61d64
+      Name: BaseLayer
+      Weight: 1.000000
+      PlaybackSpeed: 1.000000
+      Begin: 0.000000
+      End: 129.999985
+      Offset: 0.000000
+      Reversed: false
+      Disabled: false
+      BlendMode: Default
+      ScaleMode: Multiply
+      PlaybackMode: Loop
+- !<SceneObject/ace9bf30-897f-4a16-4bad-55082a82bd3f>
+  PrefabRemaps:
+    []
+  Name: Bone020
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 4.560363, y: -0.000001, z: -0.000001}
+    Rotation: {x: -5.264300, y: 14.065791, z: -25.649914}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/baf2b772-6a3e-45f4-4bc6-a71a880f62ec>
+  PrefabRemaps:
+    []
+  Name: Bip001 Pelvis
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: -90.000000, y: -90.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 8cd709fb-db52-475c-5bba-49482311ee41
+  Components:
+    []
+- !<RenderMeshVisual/c0fd6cd3-2145-40ca-5f92-57e71dab0f35>
+  PrefabRemaps:
+    []
+  Name: component_4
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 6cc0e25b-c2af-4175-94ab-173826044f5e
+  Mesh: !<reference> 1e89b408-66bb-4a04-b964-f0e331c2bc7b
+  Skin: !<reference> 54d63711-5913-4f86-526a-e3a0c64482b3
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/c531d1a1-d118-4bbd-5ca9-d44ea48a9b37>
+  PrefabRemaps:
+    []
+  Name: Bip001 Spine2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 21.258221, y: -0.002807, z: -0.000000}
+    Rotation: {x: -0.000000, y: -0.000017, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/ebc2b527-fa94-4714-4e78-630092e45344>
+  PrefabRemaps:
+    []
+  Name: Robo
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 10.000002, z: 0.000000}
+    Rotation: {x: -90.000000, y: -0.000000, z: -0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 8e272c45-fa31-43bd-6df7-3bce1cdae16d
+    - !<own> 535fe26e-fded-48a7-7e3e-8792ad87e71a
+    - !<own> c0fd6cd3-2145-40ca-5f92-57e71dab0f35
+    - !<own> 2ddd4451-2be1-41d5-6c0c-03e58151d0e4

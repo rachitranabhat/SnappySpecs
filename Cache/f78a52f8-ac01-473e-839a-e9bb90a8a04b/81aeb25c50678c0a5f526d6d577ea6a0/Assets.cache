@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    2adb7447-5b08-48c3-bc74-168f479eba5c: f78a52f8-ac01-473e-839a-e9bb90a8a04b/81aeb25c50678c0a5f526d6d577ea6a0/Data/qrcode_323604021_d4fd9873963975697e927cca5c2e4a711774119372 2.png
+  Assets:
+    - !<FileTexture/2adb7447-5b08-48c3-bc74-168f479eba5c>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1000
+        Height: 1000
+  SourceHash: 81aeb25c50678c0a5f526d6d577ea6a0
+  FileHash: 7418cb390e4d4825caa4006208312b1c
+  NativePackageItems:
+    []

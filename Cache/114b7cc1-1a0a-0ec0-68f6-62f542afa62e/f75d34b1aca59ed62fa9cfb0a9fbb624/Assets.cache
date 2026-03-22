@@ -1,0 +1,30 @@
+- !<AssetCache>
+  AssetFiles:
+    57af0a07-a3ef-47c9-b3cb-32849441bbec: 114b7cc1-1a0a-0ec0-68f6-62f542afa62e/f75d34b1aca59ed62fa9cfb0a9fbb624/Data/Hint_Zoom_In.lensanim
+    c164f599-e34a-421a-a5e8-229d294ac08c: 114b7cc1-1a0a-0ec0-68f6-62f542afa62e/f75d34b1aca59ed62fa9cfb0a9fbb624/Data/LPD_111_Zoom_in_v01.png
+  Assets:
+    - !<AnimatedTexture/57af0a07-a3ef-47c9-b3cb-32849441bbec>
+      PackagePath: ""
+      keyFrames:
+        default:
+          - time: 0.000000
+            value: 0
+          - time: 1.133333
+            value: 17
+      ReverseSupported: true
+      FrameSize: {x: 116, y: 102}
+      AnimationSequences:
+        default: 17
+      AutoPlay: false
+      Reversed: false
+      PingPong: false
+      CurrentSequence: default
+    - !<FileTexture/c164f599-e34a-421a-a5e8-229d294ac08c>
+      PackagePath: LPD_111_Zoom_in_v01.png
+      FileInfo: !<FileTextureInfo>
+        Width: 252
+        Height: 593
+  SourceHash: f75d34b1aca59ed62fa9cfb0a9fbb624
+  FileHash: fc7c3e7fd3ad128207c4bc9b6fa02232
+  NativePackageItems:
+    []

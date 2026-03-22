@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    efaea035-90b7-4359-95d3-499561ddc6d3: 4a46e0f8-3860-48f5-8a35-80cd6a9621ea/42fd6a823641fe0ac9953829daf3a104/Data/T_Rueda_ao.jpg
+  Assets:
+    - !<FileTexture/efaea035-90b7-4359-95d3-499561ddc6d3>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1024
+        Height: 512
+  SourceHash: 42fd6a823641fe0ac9953829daf3a104
+  FileHash: 033e82cece8adb50be64cc15eadba75a
+  NativePackageItems:
+    []

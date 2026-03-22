@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    8505e09c-492c-449a-ac0d-0158974a821b: 7d63067b-660d-4c53-9375-1d1c21fecb62/c27eca0b00eff474c8099537c791c6c8/Data/T_Suelo2_mask.jpg
+  Assets:
+    - !<FileTexture/8505e09c-492c-449a-ac0d-0158974a821b>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1024
+        Height: 1024
+  SourceHash: c27eca0b00eff474c8099537c791c6c8
+  FileHash: 2a4405ab5b517733fc30fe5c595ec5b1
+  NativePackageItems:
+    []

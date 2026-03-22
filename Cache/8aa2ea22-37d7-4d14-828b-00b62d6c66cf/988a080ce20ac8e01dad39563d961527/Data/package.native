@@ -1,0 +1,20 @@
+- !<NativePackageDescriptor/ed07c632-f945-4c4f-8d1b-d810ab60deba>
+  PackagePath: ""
+  StudioVersion:
+    major: 5
+    minor: 15
+    patch: 4
+    build: 26022322
+    type: Unset
+  Description: ""
+  SvgIcon: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  UpdateCheckpoint: 76
+  ExportUid: 28bb071d-01cf-4d17-a543-2df170bf7067
+  ComponentUid: 453dfd66-f9f6-431a-954c-a8c7955a867a
+  Instantiable: !<reference> 00000000-0000-0000-0000-000000000000
+  PackagePolicy: ShouldBeUnpacked
+  coreVersion: 330
+  clientVersion: 13.6000004

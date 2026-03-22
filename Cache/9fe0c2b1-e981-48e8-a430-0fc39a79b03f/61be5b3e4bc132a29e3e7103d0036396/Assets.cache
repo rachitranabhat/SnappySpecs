@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    2f94992c-f834-4a91-8245-f205940560e2: 9fe0c2b1-e981-48e8-a430-0fc39a79b03f/61be5b3e4bc132a29e3e7103d0036396/Data/M_Pantalla1_albedo.jpg
+  Assets:
+    - !<FileTexture/2f94992c-f834-4a91-8245-f205940560e2>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 2048
+        Height: 2048
+  SourceHash: 61be5b3e4bc132a29e3e7103d0036396
+  FileHash: 5066c40f2efbda62978c8ad0df8ec3da
+  NativePackageItems:
+    []

@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    cb8be100-b924-43e6-b851-c5108f2f9bab: e1c848f0-9baa-4cfc-b81c-e6fdf330ce63/0b0a36af929b27ece2e0e8bc2331ed8e/Data/M_Pantalla2_AO.jpg
+  Assets:
+    - !<FileTexture/cb8be100-b924-43e6-b851-c5108f2f9bab>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 2048
+        Height: 2048
+  SourceHash: 0b0a36af929b27ece2e0e8bc2331ed8e
+  FileHash: 331905ee45f2c36ac86f62b806c51551
+  NativePackageItems:
+    []

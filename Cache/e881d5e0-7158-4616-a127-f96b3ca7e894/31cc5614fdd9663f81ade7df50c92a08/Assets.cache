@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    800ba2f6-cf3f-434b-a126-2fa45e2ea1e9: e881d5e0-7158-4616-a127-f96b3ca7e894/31cc5614fdd9663f81ade7df50c92a08/Data/T_Suelo2_ao.jpg
+  Assets:
+    - !<FileTexture/800ba2f6-cf3f-434b-a126-2fa45e2ea1e9>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1024
+        Height: 1024
+  SourceHash: 31cc5614fdd9663f81ade7df50c92a08
+  FileHash: f52ad1ec9e7e4c518cfe7d4317336866
+  NativePackageItems:
+    []

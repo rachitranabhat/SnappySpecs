@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    6d244b0f-6f1a-413b-ac37-aecd958e4e22: 8023eed1-0156-47ec-91c1-1360f7ff8b43/0af153322e762e0dc8470f4b81dbdf49/Data/T_Rueda_r.jpg
+  Assets:
+    - !<FileTexture/6d244b0f-6f1a-413b-ac37-aecd958e4e22>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1024
+        Height: 512
+  SourceHash: 0af153322e762e0dc8470f4b81dbdf49
+  FileHash: 5884f788292dc4c50236054c96688d28
+  NativePackageItems:
+    []

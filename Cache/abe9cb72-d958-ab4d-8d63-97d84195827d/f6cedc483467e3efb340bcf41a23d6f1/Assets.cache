@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    c401d0f9-8b5f-446e-bc12-73e5198d5634: abe9cb72-d958-ab4d-8d63-97d84195827d/f6cedc483467e3efb340bcf41a23d6f1/Data/elephant_med_01_defaultMat1_normal.pvr
+  Assets:
+    - !<FileTexture/c401d0f9-8b5f-446e-bc12-73e5198d5634>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 512
+        Height: 512
+  SourceHash: f6cedc483467e3efb340bcf41a23d6f1
+  FileHash: 6fba91066a8904199962e9f743ec581b
+  NativePackageItems:
+    []

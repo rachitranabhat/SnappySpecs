@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    aa59f8fb-1f98-41ae-9d41-52e3dfbf60f0: ebec975f-670e-4c34-9ef0-9f0e9814bc04/6fb199acd4bb884964a6831b1ec3bf83/Data/Empty.png
+  Assets:
+    - !<FileTexture/aa59f8fb-1f98-41ae-9d41-52e3dfbf60f0>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 256
+        Height: 16
+  SourceHash: 6fb199acd4bb884964a6831b1ec3bf83
+  FileHash: 0a06ef1aae1d17d10e8f288b61982328
+  NativePackageItems:
+    []

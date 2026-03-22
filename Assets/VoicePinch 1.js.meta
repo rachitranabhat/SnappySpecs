@@ -1,0 +1,52 @@
+- !<AssetImportMetadata/4f507e74-a9a7-4240-8bdf-79537ece4396>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 4211da91-57c3-4415-a096-db308eaa16d5
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 4211da91-57c3-4415-a096-db308eaa16d5
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 4b983c8b-a12e-4aa7-9daa-c24feed9afed
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/4b983c8b-a12e-4aa7-9daa-c24feed9afed>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 9b9a871f-c3af-41da-8901-8742a2cb3e2c
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    audioOutput: false
+    backendUrl: false
+    internetModule: false
+    snappyObject: false
+    statusText: false
+    ttsAsset: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - internetModule: !<reference.InternetModule> 00000000-0000-0000-0000-000000000000
+      backendUrl: "https://nonextrusive-georgetta-tentatively.ngrok-free.dev/voice-to-gpt"
+      snappyObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      statusText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      audioOutput: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
+      ttsAsset: !<reference.TextToSpeechModule> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}

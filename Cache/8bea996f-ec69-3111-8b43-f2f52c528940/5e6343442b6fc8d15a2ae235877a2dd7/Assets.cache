@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    9f801404-0f97-4813-a942-a86eb853be7d: 8bea996f-ec69-3111-8b43-f2f52c528940/5e6343442b6fc8d15a2ae235877a2dd7/Data/cat_base_02.pvr
+  Assets:
+    - !<FileTexture/9f801404-0f97-4813-a942-a86eb853be7d>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 512
+        Height: 512
+  SourceHash: 5e6343442b6fc8d15a2ae235877a2dd7
+  FileHash: 3323224fb600d65b68a055c3a0163cc5
+  NativePackageItems:
+    []

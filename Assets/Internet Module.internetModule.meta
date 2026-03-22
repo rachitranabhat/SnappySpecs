@@ -1,0 +1,16 @@
+- !<AssetImportMetadata/3f75bf9e-4bc8-4086-8dfb-e265c1e58832>
+  ImportedAssetIds:
+    InternetModule: !<reference> 39562968-f6ec-4e9d-acd0-f421b5a91222
+  ImporterName: InternetModuleImporter
+  PrimaryAsset: !<reference> 39562968-f6ec-4e9d-acd0-f421b5a91222
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000

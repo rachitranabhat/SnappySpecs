@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    576a03c9-f255-4818-b9cd-5aa98df5c97c: 12b90734-bf0f-422c-a619-b8a2ea341898/fed68234e8d2115e9c0a56b25064575b/Data/M_Metal1_normal.png
+  Assets:
+    - !<FileTexture/576a03c9-f255-4818-b9cd-5aa98df5c97c>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 2048
+        Height: 2048
+  SourceHash: fed68234e8d2115e9c0a56b25064575b
+  FileHash: d4885f5d4c7f3bfc8ecc983133e486e9
+  NativePackageItems:
+    []
