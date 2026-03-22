@@ -1,16 +1,13 @@
 data:
   categories:
     - None
-    - Lens
-    - Plugin
     - Spectacles
-    - Deprecated
   severities:
     - Error
     - Warning
     - Info
     - Debug
   fontSizeIncrease: Small
-  showTimestamps: true
+  showTimestamps: false
   showGroupMessages: true
-  showTags: true
+  showTags: false

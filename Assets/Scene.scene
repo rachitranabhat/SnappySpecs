@@ -3240,7 +3240,7 @@
   PrefabRemaps:
     []
   Name: Testing_Scene
-  Enabled: false
+  Enabled: true
   Layers: 1
   LocalTransform: !<TransformEntity>
     Position: {x: 0.000000, y: 0.000000, z: 0.000000}
@@ -4137,7 +4137,7 @@
     - fe509b6a-c14a-4039-ae59-9a18eab4d1fb: 88a2a29b-d368-412c-60fe-c42aca3cefd8
     - fe9961e9-9ea9-481a-af47-2db50477905f: 1a77b076-e485-4ba9-7687-c0f54d4d2802
   Name: SpectaclesInteractionKit
-  Enabled: false
+  Enabled: true
   Layers: 1
   LocalTransform: !<TransformEntity>
     Position: {x: 0.000000, y: 0.000000, z: 0.000000}
@@ -5046,7 +5046,7 @@
   PrefabRemaps:
     []
   Name: Report_Scene
-  Enabled: true
+  Enabled: false
   Layers: 1
   LocalTransform: !<TransformEntity>
     Position: {x: 0.000000, y: -3.691167, z: 0.000000}

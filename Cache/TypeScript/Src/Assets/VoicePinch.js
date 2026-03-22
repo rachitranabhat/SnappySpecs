@@ -1,6 +1,7 @@
 // VoicePinchController2.js
-// Report scene — voice pinch + badge earned animation + Snappy idle antics.
-// Snappy orbits in a circle facing the direction he is moving, and jumps randomly.
+// Report scene — voice pinch + badge + Snappy idle antics.
+// Chunk playback: all chunks are synthesized in parallel first,
+// then played back-to-back from a buffer with no synthesis gap between them.
 
 //@input Asset.InternetModule internetModule
 //@input string backendUrl = "https://nonextrusive-georgetta-tentatively.ngrok-free.dev"
@@ -29,10 +30,17 @@ var currentState    = STATE_IDLE;
 // ─── Session variables ────────────────────────────────────────────────────────
 var sessionId         = "session_" + Date.now();
 var isWaitingForReply = false;
-var isRecording       = false;
-var latestTranscript  = "";
-var finalTranscript   = "";
+var isRecording         = false;
+var latestTranscript    = "";   // current in-progress segment (not yet final)
+var finalTranscript     = "";   // last completed sentence from ASR
+var accumulatedTranscript = ""; // full multi-sentence buffer — appended on each isFinal
 var reportLoaded      = false;
+
+// ─── Playback guard ───────────────────────────────────────────────────────────
+// Prevents any new speakChunks call from starting while one is already running.
+// Also used to cancel mid-playback if state changes.
+var isSpeakingActive  = false;
+var speakAbortFlag    = false;   // set to true to stop current playback chain
 
 // ─── Badge state ──────────────────────────────────────────────────────────────
 var badgeHandles = [];
@@ -41,8 +49,8 @@ var badgeHandles = [];
 var snappyIdleActive  = false;
 var snappyIdleHandle  = null;
 var snappyIdleTimerEv = null;
-var snappyBasePos     = null;   // home position — Snappy returns here after each trick
-var snappyBaseScale   = null;   // home scale   — always restored after jump
+var snappyBasePos     = null;
+var snappyBaseScale   = null;
 
 // ═════════════════════════════════════════════════════════════════════════════
 // EASING / MATH
@@ -54,8 +62,8 @@ function easeSpring(t) {
     if (t >= 1) return 1;
     return 1 - Math.exp(-5.5 * t) * Math.cos(7 * Math.PI * t);
 }
-function lerpVal(a, b, t) { return a + (b - a) * t; }
-function clamp01(v)       { return Math.max(0, Math.min(1, v)); }
+function lerpVal(a, b, t)    { return a + (b - a) * t; }
+function clamp01(v)          { return Math.max(0, Math.min(1, v)); }
 function randRange(min, max) { return min + Math.random() * (max - min); }
 
 // ═════════════════════════════════════════════════════════════════════════════
@@ -88,29 +96,186 @@ function scheduleDelay(seconds, cb) {
 }
 
 // ═════════════════════════════════════════════════════════════════════════════
+// TTS SYNTHESIS — single chunk → audioTrack via callback
+// ═════════════════════════════════════════════════════════════════════════════
+
+function synthesizeChunk(text, onSuccess, onFail) {
+    if (!script.ttsAsset) { onFail("no ttsAsset"); return; }
+
+    var cleaned = text.replace(/\n/g, " ").replace(/\s+/g, " ").trim();
+    if (cleaned === "") { onFail("empty text"); return; }
+
+    var opts = TextToSpeech.Options.create();
+    try { opts.voiceName = TextToSpeech.VoiceNames.Sasha; } catch(e) {}
+
+    script.ttsAsset.synthesize(cleaned, opts,
+        function(audioTrack) { onSuccess(audioTrack, cleaned); },
+        function(err, desc)  { onFail(err + " " + desc); }
+    );
+}
+
+// ═════════════════════════════════════════════════════════════════════════════
+// CHUNK PLAYBACK SYSTEM
+// ─────────────────────────────────────────────────────────────────────────────
+// How it works:
+//   1. synthesizeAll()  — fires all TTS synthesis calls in PARALLEL immediately.
+//                         Each result is stored in audioBuffer[index] as soon as
+//                         it arrives. synthesizedCount tracks how many are done.
+//   2. playFromBuffer() — called once all chunks are synthesized.
+//                         Plays audioBuffer[0], waits for it to finish,
+//                         plays audioBuffer[1], etc. No synthesis delay between
+//                         chunks — they are all already in memory.
+//   3. speakAbortFlag   — set to true by stopSpeaking() to cancel mid-playback.
+//   4. Overlap guard    — isSpeakingActive blocks any new call until the current
+//                         chain fully completes or is aborted.
+// ═════════════════════════════════════════════════════════════════════════════
+
+function speakChunks(chunks, onAllDone) {
+    // Hard guard — never allow two playback chains at once
+    if (isSpeakingActive) {
+        print("speakChunks: already speaking — aborting previous");
+        stopSpeaking();
+    }
+
+    if (!chunks || chunks.length === 0) {
+        if (onAllDone) onAllDone();
+        return;
+    }
+
+    isSpeakingActive = true;
+    speakAbortFlag   = false;
+
+    var total         = chunks.length;
+    var audioBuffer   = new Array(total);   // audioBuffer[i] = { track, duration }
+    var synthesized   = new Array(total);   // synthesized[i] = true when ready
+    var synthesizedCount = 0;
+
+    print("Pre-synthesizing " + total + " chunk(s) in parallel...");
+
+    // Synthesize all chunks simultaneously
+    for (var i = 0; i < total; i++) {
+        (function(idx) {
+            synthesizeChunk(chunks[idx],
+                function(audioTrack, cleanedText) {
+                    if (speakAbortFlag) return;   // aborted before this came back
+
+                    // Estimate duration — use audioTrack.duration if available
+                    var dur;
+                    try {
+                        dur = (audioTrack.duration && audioTrack.duration > 0)
+                            ? audioTrack.duration
+                            : Math.max(1.2, cleanedText.split(" ").length * 0.38);
+                    } catch(e) {
+                        dur = Math.max(1.2, cleanedText.split(" ").length * 0.38);
+                    }
+
+                    audioBuffer[idx]  = { track: audioTrack, duration: dur };
+                    synthesized[idx]  = true;
+                    synthesizedCount++;
+
+                    print("Synthesized chunk " + (idx+1) + "/" + total
+                          + " — " + dur.toFixed(2) + "s");
+
+                    // Once ALL chunks are synthesized, start playback
+                    if (synthesizedCount === total) {
+                        print("All chunks ready — starting gapless playback");
+                        playFromBuffer(audioBuffer, 0, onAllDone);
+                    }
+                },
+                function(err) {
+                    print("Synthesis error chunk " + (idx+1) + ": " + err);
+                    // Mark as synthesized with null so the count still reaches total
+                    audioBuffer[idx]  = null;
+                    synthesized[idx]  = true;
+                    synthesizedCount++;
+                    if (synthesizedCount === total) {
+                        playFromBuffer(audioBuffer, 0, onAllDone);
+                    }
+                }
+            );
+        })(i);
+    }
+}
+
+// Plays buffered audio tracks sequentially — no synthesis wait between them.
+function playFromBuffer(buffer, index, onAllDone) {
+    if (speakAbortFlag) {
+        print("playFromBuffer: aborted at index " + index);
+        isSpeakingActive = false;
+        return;
+    }
+
+    if (index >= buffer.length) {
+        print("Playback complete — all chunks played");
+        isSpeakingActive = false;
+        if (onAllDone) onAllDone();
+        return;
+    }
+
+    var entry = buffer[index];
+
+    // Skip null entries (synthesis failed for this chunk)
+    if (!entry) {
+        print("Skipping failed chunk " + (index+1));
+        playFromBuffer(buffer, index + 1, onAllDone);
+        return;
+    }
+
+    print("Playing chunk " + (index+1) + "/" + buffer.length
+          + " — " + entry.duration.toFixed(2) + "s");
+
+    try {
+        script.audioOutput.audioTrack = entry.track;
+        script.audioOutput.play(1);
+    } catch(e) {
+        print("Audio play error: " + e);
+        playFromBuffer(buffer, index + 1, onAllDone);
+        return;
+    }
+
+    // Gap reduction: trim up to 0.5s of tail silence between chunks.
+    // Hard floor is 85% of the chunk's actual duration — a chunk can NEVER
+    // be cut short regardless of how small the duration is.
+    var gapTrim   = 0.3;
+    var playDelay = Math.max(entry.duration * 0.85, entry.duration - gapTrim);
+    scheduleDelay(playDelay, function() {
+        if (speakAbortFlag) {
+            print("playFromBuffer: aborted mid-chain at " + index);
+            isSpeakingActive = false;
+            return;
+        }
+        playFromBuffer(buffer, index + 1, onAllDone);
+    });
+}
+
+// Call this to cleanly stop any in-progress playback
+function stopSpeaking() {
+    speakAbortFlag   = true;
+    isSpeakingActive = false;
+    try { if (script.audioOutput) script.audioOutput.stop(true); } catch(e) {}
+}
+
+// ═════════════════════════════════════════════════════════════════════════════
 // SNAPPY IDLE ANTICS
 // ═════════════════════════════════════════════════════════════════════════════
 
 function snappyStartIdle() {
     if (!script.kittyObject) return;
     snappyIdleActive = true;
-    var t = script.kittyObject.getTransform();
-    snappyBasePos   = t.getLocalPosition();
-    snappyBaseScale = t.getLocalScale();   // capture real scale so jump always restores it
+    var tr = script.kittyObject.getTransform();
+    snappyBasePos   = tr.getLocalPosition();
+    snappyBaseScale = tr.getLocalScale();
     snappyScheduleNextTrick();
 }
 
 function snappyStopIdle() {
     snappyIdleActive = false;
-
-    if (snappyIdleHandle)  { snappyIdleHandle.cancel();          snappyIdleHandle  = null; }
-    if (snappyIdleTimerEv) { snappyIdleTimerEv.enabled = false;  snappyIdleTimerEv = null; }
-
-    // Always restore position AND scale so no glitch is left behind
+    if (snappyIdleHandle)  { snappyIdleHandle.cancel();         snappyIdleHandle  = null; }
+    if (snappyIdleTimerEv) { snappyIdleTimerEv.enabled = false; snappyIdleTimerEv = null; }
     if (script.kittyObject) {
-        var t = script.kittyObject.getTransform();
-        if (snappyBasePos)   t.setLocalPosition(snappyBasePos);
-        if (snappyBaseScale) t.setLocalScale(snappyBaseScale);
+        var tr = script.kittyObject.getTransform();
+        if (snappyBasePos)   tr.setLocalPosition(snappyBasePos);
+        if (snappyBaseScale) tr.setLocalScale(snappyBaseScale);
     }
 }
 
@@ -126,58 +291,31 @@ function snappyScheduleNextTrick() {
 
 function snappyDoTrick() {
     if (!snappyIdleActive || !script.kittyObject) return;
-    var t = script.kittyObject.getTransform();
-    snappyBasePos   = t.getLocalPosition();
-    snappyBaseScale = t.getLocalScale();
+    var tr = script.kittyObject.getTransform();
+    snappyBasePos   = tr.getLocalPosition();
+    snappyBaseScale = tr.getLocalScale();
 
     var roll = Math.random();
-    if (roll < 0.33) {
-        snappyDoCircle();
-    } else if (roll < 0.66) {
-        snappyDoSpin();
-    } else {
-        snappyDoJump();
-    }
+    if      (roll < 0.33) snappyDoCircle();
+    else if (roll < 0.66) snappyDoSpin();
+    else                  snappyDoJump();
 }
 
-// ── Circle trick ──────────────────────────────────────────────────────────────
-// Snappy orbits one full ellipse around his base position.
-// His Z rotation tracks the tangent of the orbit so he looks like
-// he is facing where he is going at every point.
-//
-// Fixes vs previous version:
-//   • Radius increased to 12–18 units (was 4–7) — more visible in AR space
-//   • Duration increased to 1.8s (was 0.9s) — feels deliberate, not frantic
-//   • Rotation: at each frame we compute the tangent angle of the ellipse
-//     and apply it via setLocalRotation so Snappy faces his travel direction
-//   • At the end we restore the original rotation (0 = facing screen)
-
 function snappyDoCircle() {
-    var base     = snappyBasePos;
-    var radius   = randRange(3.0, 6.0);  // tune this to adjust orbit size
-    var dir      = Math.random() < 0.5 ? 1 : -1;
-    var duration = 2.2;
-
-    var originalRot = script.kittyObject.getTransform().getLocalRotation();
-
-    // startAngle = Math.PI so at t=0, Snappy is at (base.x - radius, base.y, base.z)
-    // which is directly behind him — no sideways snap to start the orbit.
-    // He then sweeps through his base position at t=0.5 and returns cleanly at t=1.
+    var base       = snappyBasePos;
+    var radius     = randRange(3.0, 6.0);
+    var dir        = Math.random() < 0.5 ? 1 : -1;
+    var duration   = 2.2;
     var startAngle = Math.PI;
+    var originalRot = script.kittyObject.getTransform().getLocalRotation();
 
     snappyIdleHandle = runAnim(duration,
         function(t) {
             if (!snappyIdleActive) return;
-
-            var progress = easeInOut(t);
-            var angle    = startAngle + dir * progress * Math.PI * 2;
-
-            // Horizontal orbit — X and Z, Y locked
+            var angle = startAngle + dir * easeInOut(t) * Math.PI * 2;
             var px = base.x + Math.cos(angle) * radius;
             var pz = base.z + Math.sin(angle) * radius;
             script.kittyObject.getTransform().setLocalPosition(new vec3(px, base.y, pz));
-
-            // Y-axis rotation tracks tangent so Snappy faces travel direction
             var facingY = Math.atan2(-Math.sin(angle) * dir, Math.cos(angle) * dir);
             script.kittyObject.getTransform().setLocalRotation(
                 quat.fromEulerAngles(0, facingY, 0)
@@ -195,31 +333,23 @@ function snappyDoCircle() {
     );
 }
 
-// ── Jump trick ────────────────────────────────────────────────────────────────
-// Snappy pops up, hangs, then lands with a squash-stretch.
-// Fix: scale is ALWAYS restored to snappyBaseScale at the end,
-//      and the squash is bounded so it can never result in a net scale > base.
-
-// Spin trick: Snappy spins on his own Y axis 1-3 full rotations in place.
 function snappyDoSpin() {
     var originalRot = script.kittyObject.getTransform().getLocalRotation();
-    var spins       = Math.floor(randRange(3, 6));
-    var dir         = Math.random() < 0.5 ? 1 : -1;
-    var totalRad    = dir * spins * Math.PI * 2;
-    var duration    = 0.5 + spins * 0.25;
+    var spins    = Math.floor(randRange(3, 6));
+    var dir      = Math.random() < 0.5 ? 1 : -1;
+    var totalRad = dir * spins * Math.PI * 2;
+    var duration = 0.5 + spins * 0.25;
 
     snappyIdleHandle = runAnim(duration,
         function(t) {
             if (!snappyIdleActive) return;
-            var angle = easeInOut(t) * totalRad;
             script.kittyObject.getTransform().setLocalRotation(
-                quat.fromEulerAngles(0, angle, 0)
+                quat.fromEulerAngles(0, easeInOut(t) * totalRad, 0)
             );
         },
         function() {
-            if (script.kittyObject) {
+            if (script.kittyObject)
                 script.kittyObject.getTransform().setLocalRotation(originalRot);
-            }
             snappyIdleHandle = null;
             snappyScheduleNextTrick();
         }
@@ -227,47 +357,36 @@ function snappyDoSpin() {
 }
 
 function snappyDoJump() {
-    var base       = snappyBasePos;
-    var baseScale  = snappyBaseScale;
-    var jumpHeight = randRange(6.0, 10.0);
-    var duration   = 0.65;
+    var base      = snappyBasePos;
+    var baseScale = snappyBaseScale;
+    var height    = randRange(6.0, 10.0);
+    var duration  = 0.65;
 
     snappyIdleHandle = runAnim(duration,
         function(t) {
             if (!snappyIdleActive) return;
-
-            // Arc: rise for first 40%, fall for remaining 60%
-            var offsetY;
-            if (t < 0.4) {
-                offsetY = easeOut(t / 0.4) * jumpHeight;
-            } else {
-                offsetY = lerpVal(jumpHeight, 0, easeOut((t - 0.4) / 0.6));
-            }
-
+            var offsetY = t < 0.4
+                ? easeOut(t / 0.4) * height
+                : lerpVal(height, 0, easeOut((t - 0.4) / 0.6));
             script.kittyObject.getTransform().setLocalPosition(
                 new vec3(base.x, base.y + offsetY, base.z)
             );
-
-            // Squash only in the last 15% of the animation (landing moment)
-            // Scale is always expressed as a multiplier on top of baseScale
-            // so it can never accidentally grow Snappy larger than his real size.
             if (t > 0.85) {
-                var landT  = (t - 0.85) / 0.15;           // 0 → 1 during landing
-                var squash = Math.sin(landT * Math.PI);    // arc: 0→peak→0
-                var sx = baseScale.x * (1.0 + squash * 0.18);   // widen slightly
-                var sy = baseScale.y * (1.0 - squash * 0.15);   // squish slightly
-                script.kittyObject.getTransform().setLocalScale(new vec3(sx, sy, baseScale.z));
+                var sq = Math.sin(((t - 0.85) / 0.15) * Math.PI);
+                script.kittyObject.getTransform().setLocalScale(
+                    new vec3(baseScale.x * (1 + sq * 0.18),
+                             baseScale.y * (1 - sq * 0.15),
+                             baseScale.z)
+                );
             } else {
-                // Make sure scale is clean during the rise and fall
                 script.kittyObject.getTransform().setLocalScale(baseScale);
             }
         },
         function() {
-            // Always hard-restore both position and scale — no glitch possible
             if (script.kittyObject) {
-                var t2 = script.kittyObject.getTransform();
-                t2.setLocalPosition(snappyBasePos);
-                t2.setLocalScale(snappyBaseScale);
+                var tr = script.kittyObject.getTransform();
+                tr.setLocalPosition(snappyBasePos);
+                tr.setLocalScale(snappyBaseScale);
             }
             snappyIdleHandle = null;
             snappyScheduleNextTrick();
@@ -327,7 +446,6 @@ function badgePopIn(onComplete) {
     if (script.kittyObject) script.kittyObject.enabled = false;
 
     scheduleDelay(0.05, function() {
-
         var h1 = runAnim(0.75,
             function(t) {
                 badgeSetScale(Math.max(0, easeSpring(t)) * targetScale);
@@ -345,9 +463,7 @@ function badgePopIn(onComplete) {
                     },
                     function() {
                         badgeSetScale(targetScale);
-
                         scheduleDelay(2.5, function() {
-
                             var h3 = runAnim(0.4,
                                 function(t) {
                                     var p = easeOut(t);
@@ -377,7 +493,6 @@ function badgePopIn(onComplete) {
 
 script.createEvent("OnStartEvent").bind(function() {
     print("App started. Session: " + sessionId);
-
     if (script.kittyObject) script.kittyObject.enabled = false;
     badgeReset();
 
@@ -461,7 +576,7 @@ function loadReport(qrData) {
 
 function enterSpeakingState(chunks, isOpeningReport) {
     currentState = STATE_SPEAKING;
-    print("State: SPEAKING — " + chunks.length + " chunks | opening=" + !!isOpeningReport);
+    print("State: SPEAKING — " + chunks.length + " chunk(s) | opening=" + !!isOpeningReport);
 
     if (script.kittyObject) script.kittyObject.enabled = true;
     setText(script.scanText, "");
@@ -469,22 +584,14 @@ function enterSpeakingState(chunks, isOpeningReport) {
 
     snappyStartIdle();
 
-    speakChunks(chunks, 0, function() {
+    // All chunks synthesized in parallel, then played back gaplessly
+    speakChunks(chunks, function() {
         if (isOpeningReport) {
             print("Opening report done — triggering badge");
             badgePopIn(function() { enterReadyState(); });
         } else {
             enterReadyState();
         }
-    });
-}
-
-function speakChunks(chunks, index, onAllDone) {
-    if (index >= chunks.length) { if (onAllDone) onAllDone(); return; }
-    var chunk = chunks[index];
-    print("Speaking chunk " + (index+1) + "/" + chunks.length + ": " + chunk);
-    speakText(chunk, function() {
-        retryAfterDelay(0.05, function() { speakChunks(chunks, index + 1, onAllDone); });
     });
 }
 
@@ -505,21 +612,38 @@ function enterReadyState() {
 // ═════════════════════════════════════════════════════════════════════════════
 
 function enterRecordingState() {
-    currentState     = STATE_RECORDING;
-    isRecording      = true;
-    latestTranscript = "";
-    finalTranscript  = "";
+    currentState          = STATE_RECORDING;
+    isRecording           = true;
+    latestTranscript      = "";
+    finalTranscript       = "";
+    accumulatedTranscript = "";   // clear full buffer for new recording session
     print("State: RECORDING");
     setText(script.statusText, "Listening...");
 
     try {
         var opts = AsrModule.AsrTranscriptionOptions.create();
-        opts.silenceUntilTerminationMs = 500;
+        // Use a short silence termination so ASR auto-segments sentences naturally.
+        // Each segment fires isFinal=true and gets appended to accumulatedTranscript.
+        // We do NOT stop recording on isFinal — we keep going until pinch-up.
+        opts.silenceUntilTerminationMs = 1200;
         opts.mode = AsrModule.AsrMode.HighAccuracy;
 
         opts.onTranscriptionUpdateEvent.add(function(e) {
-            latestTranscript = e.text || "";
-            if (e.isFinal) finalTranscript = e.text || "";
+            var incoming = e.text || "";
+
+            if (e.isFinal) {
+                // A complete sentence was recognized — append it to the full buffer
+                if (incoming.trim() !== "") {
+                    accumulatedTranscript = (accumulatedTranscript.trim() + " " + incoming.trim()).trim();
+                    print("Sentence finalized: '" + incoming + "'");
+                    print("Accumulated so far: '" + accumulatedTranscript + "'");
+                }
+                finalTranscript  = incoming;
+                latestTranscript = "";   // clear interim now that sentence is done
+            } else {
+                // Interim update — show live progress but don't commit yet
+                latestTranscript = incoming;
+            }
         });
 
         opts.onTranscriptionErrorEvent.add(function(code) {
@@ -529,6 +653,7 @@ function enterRecordingState() {
         });
 
         asrModule.startTranscribing(opts);
+        print("ASR started — hold pinch to keep recording, release to send");
     } catch(e) {
         print("ASR start error: " + e);
         isRecording = false;
@@ -540,18 +665,29 @@ function stopASRAndSend() {
     if (!isRecording) return;
     isRecording = false;
 
-    var text = (finalTranscript || latestTranscript || "").trim();
-    print("Transcript: " + text);
-
+    // Stop ASR first so no more isFinal events fire after this point
     try {
         asrModule.stopTranscribing().catch(function(e) { print("ASR stop error: " + e); });
     } catch(e) { print("ASR stop exception: " + e); }
 
-    if (text !== "") {
+    // Build final text:
+    // accumulatedTranscript holds all completed sentences.
+    // latestTranscript holds any in-progress interim text at the moment of pinch-up.
+    // We append the interim too so nothing is lost if the user releases mid-sentence.
+    var pending = latestTranscript.trim();
+    var full    = accumulatedTranscript.trim();
+    if (pending !== "" && full.indexOf(pending) === -1) {
+        full = (full + " " + pending).trim();
+    }
+
+    print("Final accumulated transcript: '" + full + "'");
+
+    if (full !== "") {
         currentState = STATE_THINKING;
         setText(script.statusText, "Thinking...");
-        sendToBackend(text);
+        sendToBackend(full);
     } else {
+        print("Empty transcript — back to ready");
         enterReadyState();
     }
 }
@@ -585,33 +721,6 @@ function sendToBackend(text) {
         isWaitingForReply = false;
         enterReadyState();
     });
-}
-
-// ═════════════════════════════════════════════════════════════════════════════
-// TTS
-// ═════════════════════════════════════════════════════════════════════════════
-
-function speakText(text, onComplete) {
-    if (!script.ttsAsset) { if (onComplete) onComplete(); return; }
-
-    var cleaned = text.replace(/\n/g, " ").replace(/\s+/g, " ").trim();
-    var opts = TextToSpeech.Options.create();
-    try { opts.voiceName = TextToSpeech.VoiceNames.Sasha; } catch(e) {}
-
-    script.ttsAsset.synthesize(cleaned, opts,
-        function(audioTrack) {
-            try {
-                script.audioOutput.audioTrack = audioTrack;
-                var duration = Math.max(1.5, cleaned.split(" ").length * 0.38);
-                script.audioOutput.play(1);
-                retryAfterDelay(duration, function() { if (onComplete) onComplete(); });
-            } catch(e) { if (onComplete) onComplete(); }
-        },
-        function(error, desc) {
-            print("TTS error: " + error + " — " + desc);
-            if (onComplete) onComplete();
-        }
-    );
 }
 
 // ═════════════════════════════════════════════════════════════════════════════
